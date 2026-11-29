@@ -18,3 +18,7 @@ jobs:
           python-version: '3.12'
       - name: Check public text and internal links
         run: python tools/validate_public.py
+      - name: Install review schema validator
+        run: python -m pip install jsonschema==4.23.0
+      - name: Validate offline review data and negative controls
+        run: python tools/validate_review.py

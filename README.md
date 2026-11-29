@@ -125,7 +125,7 @@ The proposed responsibility model preserves the existing controller's physical e
 
 ## Technical due diligence
 
-**[Component inputs, outputs and concrete data examples](docs/COMPONENT_IO_FORMATS.md)** — engineering review format for all portfolio technologies, with typed JSON examples and a clear distinction between established evidence and the proposed production interface.
+**[Component inputs, outputs and concrete data examples](docs/COMPONENT_IO_FORMATS.md)** — functional I/O register, strict offline data schema and parseable examples for every portfolio technology. [Product interface qualification](docs/PRODUCT_INTERFACE_QUALIFICATION.md) gives build-specific acceptance requirements.
 
 | Review topic | Documents |
 |:--|:--|

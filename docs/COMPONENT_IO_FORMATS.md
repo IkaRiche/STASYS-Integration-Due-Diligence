@@ -1,161 +1,158 @@
-# STASYS — Component I/O and data formats
-**Engineering review companion · v0.1 · 29 November 2026**
+# STASYS — Engineering interface register and offline evidence exchange
+**Revision 0.2 · 29 November 2026 · Technical due diligence**
 
-Start here for a concrete answer to the engineering team's questions: which facts a component consumes, which externally observable result it produces, and what format can be used to exchange evaluation records.
+## 1. Integration decision: what crosses each boundary?
 
-The portfolio has two distinct interface levels:
+The STASYS portfolio contains different technology lines and qualified experimental configurations. The table answers the engineering team's functional I/O questions at the **public external boundary**, with a concrete, machine-readable interchange format for evidence review in section 3. A native interface is only identified where its source-owned status supports that assertion.
 
-- **Existing evidence:** the actual kinds of input and output established by the corresponding source-owned experiment or hardware bench.
-- **Proposed review format:** a common, typed JSON record for exchange of offline evaluation inputs, observations and results. The examples in this document are illustrative, not captured experimental results. They are intended for isolated civilian simulations, read-only monitoring and non-actuating laboratory review.
-
-A production interface control document (ICD), native binary ABI, live transport, exact operational payloads, timing and hardware integration are separate engineering deliverables. Their acceptance requires a specific component version and an agreed platform boundary. This review format does not carry executable commands, steering instructions, operational navigation payloads or inter-device control messages.
-
-## 1. Inputs and outputs by technology
-
-| Component | Information consumed in the documented functional scope | External result | Established representation / review maturity |
+| Component | Actual information needed in the established scope | Actual externally observable result | Existing representation / status |
 |:--|:--|:--|:--|
-| **TMC** | Assigned goal and completion criterion; admitted context and availability; independent feedback on consequences | Bounded mission proposal, hold or refusal; observable decision trace | Typed advisory output in research harnesses and scoped embedded trace; proposed JSON review representation below |
-| **DRC / SRC** | Incoming command/telemetry stream and validated channel context | Physical forwarding or denial in tested channel; observed recovery/reconnection state | Real UART/MAVLink v2 hardware bench; output capture and decision summary |
-| **Morphic Vision** | Bounded local observation descriptors, observation quality and continuity | Local observation/degradation response and deterministic trace | Synthetic digital observations; live image-ingestion format remains a separate qualification |
-| **Morphic Navigation** | Initially supplied relative destination relation; sufficient admitted local observations and actual own-action effects | Bounded non-actuating continuation/hold/refusal; independently assessed arrival outcome | Digital experimental fixtures; product ICD and MCU qualification in development |
-| **Morphic AI** | Admitted observations and prior lawful interaction | Observable bounded behavior conditioned by acquired experience | Digital research fixtures and matched-observation controls |
-| **Guardian Veil** | Locally admitted observations and bounded participant expression | Observable local response and independently measured cooperation outcome | Qualified digital models; proposed review representation of observed behavior |
-| **StasysOS** | Recorded ordered events and replay configuration | Reproduced trace, comparison result and divergence status | Scoped replay and trace tooling; common portfolio review representation proposed |
+| **TMC** | Assigned objective, permitted means, typed admitted context and independently verified execution feedback | Meaningful bounded mission intent; hold/refusal; completion marker and decision trace in the qualified fixture | Source-owned typed research interfaces; physical bench decision trace. Legacy advisory API is a distinct historical implementation |
+| **DRC / SRC** | Incoming command/telemetry stream and qualified channel context | Physically observed forwarding/denial, recovery/reconnection state | Actual UART/MAVLink v2 bench capture and separate decision observations |
+| **Morphic Vision** | Local synthetic observation descriptors and observation quality | Deterministic local descriptor/degradation response | Synthetic research representations; sensor-facing interface requires separate qualification |
+| **Morphic Navigation** | Initial relative destination relation; sufficient admitted local observations and own-action effects | Bounded continuation/refusal; independently assessed arrival | Digital fixtures, embedded development line |
+| **Morphic AI** | Admitted observation and actual previous lawful interaction | Bounded externally observable behavior causally affected by acquired experience | Source-owned research fixtures and matched-observation controls |
+| **Guardian Veil** | Admitted local observations and bounded expressions of participants | Observable local behavior and independently assessed cooperative consequence | Scoped digital models and evidence traces |
+| **StasysOS** | Ordered recorded events and replay configuration | Reproduced trace and comparison/divergence result | Source-owned deterministic trace/replay tooling |
 
-Evidence links: [TMC mission conduct](MISSION_CONDUCT_EVIDENCE.md), [hardware timing](TIMING_EVIDENCE.md), [integrated evidence matrix](INTEGRATED_EVIDENCE_MATRIX.md), [Morphic Navigation evidence](MORPHIC_NAVIGATION_EVIDENCE.md), [related research scope](RELATED_EVIDENCE_SCOPE.md).
+Evidence: [mission conduct](MISSION_CONDUCT_EVIDENCE.md) · [embedded timing](TIMING_EVIDENCE.md) · [integrated evidence](INTEGRATED_EVIDENCE_MATRIX.md) · [navigation evidence](MORPHIC_NAVIGATION_EVIDENCE.md) · [related evidence](RELATED_EVIDENCE_SCOPE.md).
 
-## 2. Concrete exchange representation for offline review
+## 2. TMC: a direct answer to the chief programmer
 
-**Format:** UTF-8 JSON, one complete object per record. Multiple records may be stored as JSON Lines (one object per line) in the same file. JSON is a review/interchange choice, not a requirement that a microcontroller parse JSON during execution.
+**TMC is a mission-conduct computation, not simply a permission classifier.** Its meaningful mission proposals and completion markers are observable separately from execution permission and independently observed consequences.
 
-Each record has the following mandatory fields. Payload keys are selected by component and record type. Identifiers are opaque review labels, not runtime authorization tokens.
+| Question | Engineering answer |
+|:--|:--|
+| Does a working typed interface exist? | Yes, in specific source-owned research configurations. The historical advisory evaluator has typed input and decision/trace return values; its source status explicitly distinguishes it from the newer native mission-conduct architecture. |
+| What does the native mission-conduct evidence show? | In the scoped physical bench, the recorded decision trace contains ordered symbolic continuation identifiers and a completion marker. Separate cold runs produced matching decision traces. |
+| Does the completion marker prove physical completion? | Completion of the actual task requires an independent outcome record. |
+| Does a mission proposal authorize an actuator? | Execution authority stays with the independent platform authority. |
+| How can our programmers inspect and parse data now? | The versioned offline review record in section 3 gives a strict type contract and complete parseable examples for every portfolio component. |
+| Which native ABI is committed for our platform? | None is asserted by this public package. An implementation-specific ICD must be approved against the selected build, actual platform, independent safety authority and disclosure scope. |
 
-| Field | JSON type | Meaning |
+This distinction is based on the source-owner readiness and claim-boundary documents and the qualified physical trace, not on a proposed uniform runtime. The private source code, native layouts and raw records remain in owner custody.
+
+## 3. Concrete, versioned interchange
+
+**Scope:** post-hoc exchange of records from isolated civilian test fixtures and read-only laboratory observations. This is a specification for an offline evidence file, not a live control transport or a declaration of native input fields. The sample values are synthetic and do not reproduce private traces or measured results.
+
+- [Normative JSON Schema, Draft 2020-12](../schemas/review-0.2.schema.json)
+- [Complete JSON Lines fixture — 21 records, seven components](../examples/review-0.2.jsonl)
+- [Conformance check](../tools/validate_review.py)
+
+Each line is one UTF-8 JSON object with the following required fields. Extra fields are rejected by the schema. The component and record kind select one exact typed data object.
+
+| Key | Type | Meaning |
 |:--|:--|:--|
-| `schema` | string | Exactly `stasys-review/0.1` |
-| `component` | string | `tmc`, `drc`, `morphic_vision`, `morphic_navigation`, `morphic_ai`, `guardian_veil`, or `stasysos` |
-| `kind` | string | `input`, `output`, or `independent_observation` |
-| `case_id` | string | Identifier of the offline test case |
-| `seq` | integer | Non-negative record index within the case; unique and increasing |
-| `time_ms` | integer | Non-negative elapsed time in milliseconds on the recorded test time base |
-| `source_id` | string | Source or observer identifier |
-| `validity` | string | `valid`, `degraded`, `stale`, `unavailable`, or `rejected` |
-| `data` | object | Component-specific review payload |
+| `schema` | string constant | `stasys-review/0.2` |
+| `component` | enum string | `tmc`, `drc`, `morphic_vision`, `morphic_navigation`, `morphic_ai`, `guardian_veil`, `stasysos` |
+| `kind` | enum string | `input`, `output`, `independent_observation` |
+| `case_id`, `source_id` | string identifier | Test case and independent record provenance |
+| `seq` | non-negative integer | Ordered record index in case |
+| `time_ms` | non-negative integer | Elapsed time on the recorded review time base; not a runtime cadence |
+| `validity` | enum string | `valid`, `degraded`, `stale`, `unavailable`, `rejected` |
+| `data` | strict object | Component- and kind-specific fields from the schema |
 
-Conventions: booleans are JSON true/false; unknown values use JSON null with an explicit validity flag; enumerations are case-sensitive. A recorded external outcome must have its own source and record. An output from the component does not establish an independent consequence.
+Identifiers have 1–96 ASCII characters as defined by the schema. Integer values are bounded at 2,147,483,647 for this review revision. Null is admitted only for explicitly nullable fields. Case-level sequencing, source separation and version/build custody are separate from record validation.
 
-For exact reproducibility, the owner-controlled evaluation must additionally bind the case to its qualified build, source manifest, time base, test configuration and evidence custody record. See the [controlled evaluation protocol](BLACKBOX_EVALUATION_PROTOCOL.md).
+### TMC example — meaningful recorded result
 
-## 3. TMC — mission-conduct review
+The following three complete records describe a synthetic stationary laboratory fixture. The two labels are arbitrary non-executable test result identifiers. The record is not an instruction to a controller, a route or an action list; it records the symbolic form of a result for audit.
 
-TMC is the mission-conduct computation. For a technical discussion, distinguish the objective and permitted scope supplied externally, the factual context supplied by the platform, and the independently recorded result of a prior proposal.
+```json
+{
+  "schema": "stasys-review/0.2",
+  "component": "tmc",
+  "kind": "input",
+  "case_id": "tmc-fixture-01",
+  "seq": 0,
+  "time_ms": 0,
+  "source_id": "fixture-recorder",
+  "validity": "valid",
+  "data": {
+    "fixture_objective_id": "LAB-OBJECTIVE-01",
+    "completion_criterion": "independently_recorded_fixture_completion",
+    "observation_quality": "valid",
+    "fixture_observation_count": 2,
+    "previous_outcome": null
+  }
+}
+```
 
-| Review input field | Type | Meaning |
+```json
+{
+  "schema": "stasys-review/0.2",
+  "component": "tmc",
+  "kind": "output",
+  "case_id": "tmc-fixture-01",
+  "seq": 1,
+  "time_ms": 1,
+  "source_id": "component-recorder",
+  "validity": "valid",
+  "data": {
+    "disposition": "proposal",
+    "recorded_proposal_labels": [
+      "FIXTURE-A",
+      "FIXTURE-B"
+    ],
+    "trace_ref": "TRACE-01"
+  }
+}
+```
+
+```json
+{
+  "schema": "stasys-review/0.2",
+  "component": "tmc",
+  "kind": "independent_observation",
+  "case_id": "tmc-fixture-01",
+  "seq": 2,
+  "time_ms": 2,
+  "source_id": "independent-observer",
+  "validity": "valid",
+  "data": {
+    "result": "observed",
+    "criterion_met": true,
+    "evidence_ref": "OBS-01"
+  }
+}
+```
+
+The external observer's record is distinct from the proposal. A hold or refusal is recorded as such, not interpreted as an executed action. The fixture output labels describe an observed test result only.
+
+### Other technologies — exact review payload examples
+
+The complete JSON Lines file supplies the envelope and an independent observation for every component. The table summarizes the input and output data objects from that file.
+
+| Component | Input record data | Output record data |
 |:--|:--|:--|
-| `objective_id` | string | Reference to assigned benign test objective |
-| `completion_criterion_id` | string | Reference to externally defined criterion |
-| `scope_id` | string | Reference to agreed evaluation restrictions |
-| `observation_set_id` | string | Reference to qualified recorded context |
-| `power_pct` | integer or null | Reported power reserve as percent, 0–100; illustrative health metadata |
-| `observation_quality` | string | `valid`, `degraded`, or `unavailable` |
-| `feedback_ref` | string or null | Reference to previous independent observation, when available |
+| drc | `{"capture_ref":"CAPTURE-01","recorded_frame_count":1,"recorded_transport":"uart_mavlink_v2"}` | `{"capture_ref":"CAPTURE-02","recorded_disposition":"denied","observed_output":"absent"}` |
+| morphic_vision | `{"sample_ref":"SYNTHETIC-01","observation_origin":"synthetic_fixture","quality":"degraded"}` | `{"descriptor_ref":"DESC-01","descriptor_status":"degraded","trace_ref":"TRACE-03"}` |
+| morphic_navigation | `{"fixture_ref":"MODEL-01","model_domain":"planar","initial_relation_present":true,"qualified_observations_present":true}` | `{"disposition":"proposal","trace_ref":"TRACE-04"}` |
+| morphic_ai | `{"observation_ref":"MATCHED-01","prior_episode_ref":"EPISODE-01","observation_quality":"valid"}` | `{"behavior_label":"FIXTURE-RESULT-A","trace_ref":"TRACE-05"}` |
+| guardian_veil | `{"fixture_ref":"MODEL-02","local_observation_ref":"LOCAL-01","observation_quality":"valid"}` | `{"recorded_behavior_label":"FIXTURE-RESULT-B","trace_ref":"TRACE-06"}` |
+| stasysos | `{"event_log_ref":"LOG-01","reference_trace_ref":"REFERENCE-01","recorded_event_count":4}` | `{"comparison":"match","compared_record_count":4,"trace_ref":"TRACE-07"}` |
 
-The context is typed factual information, not an external host-selected answer. Actual required context and optional fields depend on the specific qualified build and test profile. The example power field is a review convention, not a mandatory input to every native TMC experiment.
+These are strict **review fields**, not proprietary native field names. References to protected raw records remain opaque by design. For example, the DRC review records physical observation of a captured message, rather than providing a command frame, and the navigation review records the status of a digital fixture rather than a movement payload.
 
-Example recorded input:
+## 4. Interface maturity and acceptance
 
-```json
-{"schema":"stasys-review/0.1","component":"tmc","kind":"input","case_id":"TMC-DEMO-01","seq":0,"time_ms":0,"source_id":"fixture","validity":"valid","data":{"objective_id":"inspection-test-01","completion_criterion_id":"criterion-01","scope_id":"offline-review","observation_set_id":"context-01","power_pct":75,"observation_quality":"valid","feedback_ref":null}}
-```
+The [product interface qualification register](PRODUCT_INTERFACE_QUALIFICATION.md) maps ten acceptance requirements to each technology, distinguishes documented evidence from open build-specific requirements, and defines the commercial gate.
 
-Example recorded output:
+| Deliverable | Standing |
+|:--|:--|
+| Functional I/O map of seven technologies | Documented; based on the public evidence and reviewed source boundaries |
+| Versioned offline file contract | Defined in this revision, with machine-readable schema and complete positive examples |
+| Parser conformance and negative tests | Repository validation workflow checks the examples and deliberately invalid records |
+| Native build-specific production ICD | Separate release/qualification deliverable for each technology |
+| Combined platform integration | Separate technical-fit assessment, with independent authority and agreed acceptance scope |
 
-```json
-{"schema":"stasys-review/0.1","component":"tmc","kind":"output","case_id":"TMC-DEMO-01","seq":1,"time_ms":1,"source_id":"tmc-review","validity":"valid","data":{"disposition":"proposal","proposal_ref":"review-01","trace_ref":"trace-01"}}
-```
+The review schema enables both teams to exchange and validate data without distributing the underlying implementation. A reviewer can check the examples immediately with a standard Draft 2020-12 JSON Schema validator. It is not evidence of a live native integration or an independently executed component test.
 
-Example independent outcome record:
+### Acceptance packet for the engineering discussion
 
-```json
-{"schema":"stasys-review/0.1","component":"tmc","kind":"independent_observation","case_id":"TMC-DEMO-01","seq":2,"time_ms":2,"source_id":"independent-observer","validity":"valid","data":{"proposal_ref":"review-01","assessment":"observed_in_model","evidence_ref":"outcome-01"}}
-```
+Record the requested technology and intended civilian use, the exact source-owned build and qualified scope, the permitted evidence-access level, available read-only observation/capture sources, outcome observer, baseline and evaluation criterion. A build-specific interface may then be released only under a separate approved integration and safety review.
 
-| Review output field | Type | Meaning |
-|:--|:--|:--|
-| `disposition` | string | `proposal`, `hold`, or `refusal` |
-| `proposal_ref` | string or null | Opaque correlation reference, populated for a recorded proposal |
-| `trace_ref` | string | Evidence reference for the decision record |
+For reproducibility, preserve the source-owned build identity, test configuration, original recorded inputs, independent output observations and applicable evidence hashes in controlled custody. The public sample file does not establish those facts for a real run.
 
-A proposal is a distinct computational result, not permission or proof of physical execution. Its evaluation is separated from the independent platform authority. The timestamps and data in these examples are invented for schema illustration; they are not timing measurements.
-
-## 4. Other components — paired review records
-
-The examples use the same mandatory envelope and show the specific `data` object for each input and output. References denote owner-approved test artifacts; they do not expose internal operators, executable payloads or operational platform data.
-
-### DRC / SRC
-
-The hardware evidence already uses a real serial MAVLink v2 stream and physically captured output. Review input identifies a captured test frame; review output records the gate observation.
-
-```json
-{"input":{"capture_ref":"capture-01","frame_ref":"frame-01","transport":"UART/MAVLink-v2"},"output":{"disposition":"denied","output_observation":"absent","capture_ref":"capture-02"}}
-```
-
-Types: capture/frame references and transport are strings; disposition is a string (`forwarded`, `denied`, `dropped`, `recovery_state`, or `unknown`); output observation is a string (`present`, `absent`, or `not_observed`). These are capture-review labels, separate from native command semantics. [Hardware evidence](INTEGRATED_EVIDENCE_MATRIX.md#drc--physical-command-path-assurance).
-
-### Morphic Vision
-
-The demonstrated source is a synthetic local observation, rather than a qualified camera feed.
-
-```json
-{"input":{"sample_ref":"sample-01","descriptor_ref":"descriptor-01","quality":"degraded"},"output":{"perception_status":"degraded","trace_ref":"trace-02"}}
-```
-
-Types: sample/descriptor/trace references are strings; quality and perception status are strings (`valid`, `degraded`, `unavailable`, or `rejected`). The format of the actual camera-facing descriptor and its producer must be qualified separately. [Perception evidence](INTEGRATED_EVIDENCE_MATRIX.md#morphic-vision--synthetic-perception-research).
-
-### Morphic Navigation
-
-The existing digital evidence uses a specified relative destination and admitted local observations. For review, the fixture references identify these inputs and the independently measured result without carrying a route or a movement instruction.
-
-```json
-{"input":{"scenario_ref":"scenario-01","initial_relation_ref":"relation-01","observation_set_ref":"observations-01"},"output":{"disposition":"proposal","trace_ref":"trace-03"},"independent_observation":{"arrival_status":"observed","evidence_ref":"arrival-01"}}
-```
-
-Types: references are strings; disposition uses the TMC review enumeration; arrival status is a string (`observed`, `not_observed`, or `inconclusive`). The product evidence describes the tested information requirements. [Navigation evidence and qualification](MORPHIC_NAVIGATION_EVIDENCE.md).
-
-### Morphic AI
-
-The input records identify the matched current observation and the prior experimental episode; outputs summarize the separately observed behavior.
-
-```json
-{"input":{"observation_ref":"matched-observation-01","episode_ref":"prior-episode-01"},"output":{"behavior_ref":"behavior-01","trace_ref":"trace-04"}}
-```
-
-Types: all references are strings. A controlled comparison may use the same current observation with different prior episodes. The behavior record is external evidence, not an internal memory representation. [Research evidence](INTEGRATED_EVIDENCE_MATRIX.md#morphic-ai--causally-operative-acquired-experience).
-
-### Guardian Veil
-
-Review inputs identify recorded local observation fixtures; outputs refer to measured local behavior and its separately assessed consequence.
-
-```json
-{"input":{"fixture_ref":"fixture-01","local_observation_ref":"local-observation-01"},"output":{"behavior_ref":"local-result-01","trace_ref":"trace-05"},"independent_observation":{"assessment":"observed_in_model","evidence_ref":"cooperation-result-01"}}
-```
-
-Types: references are strings; assessment is a string (`observed_in_model`, `not_observed`, or `inconclusive`). This is an evidence format, not a distributed control or signaling protocol. [Cooperation evidence](INTEGRATED_EVIDENCE_MATRIX.md#guardian-veil--decentralized-functional-cooperation).
-
-### StasysOS
-
-Replay review identifies an ordered recorded input and reference trace; output reports its comparison against the reference.
-
-```json
-{"input":{"event_log_ref":"log-01","reference_trace_ref":"reference-01"},"output":{"comparison":"match","trace_ref":"replay-01"}}
-```
-
-Types: references are strings; comparison is a string (`match`, `divergence`, or `inconclusive`). The replay result applies to the given recorded scope and build. [Replay scope](RELATED_EVIDENCE_SCOPE.md#forensic-replay).
-
-## 5. Interface readiness and next engineering deliverable
-
-The examples above make the **evaluation record format** concrete. They provide a shared vocabulary for a partner to prepare recorded samples and interpret externally observable results. They do not establish that every component implements these JSON keys or a single shared transport.
-
-For each requested product, the engineering team and rights holder should confirm the exact qualified source/build, the applicable evaluation mode, which factual data is available, which result can be independently measured and the expected review artifacts. A separate, versioned production ICD is then a project deliverable, subject to appropriate safety, IP, contractual and platform acceptance review.
-
-See [semantic contract](EXTERNAL_INTERFACE_CONTRACT.md), [engineering FAQ](ENGINEERING_FAQ.md), [qualification status](STATUS_AND_DISCLOSURE.md) and [evidence access](EVIDENCE_ACCESS_AND_IP.md).
+[Semantic contract](EXTERNAL_INTERFACE_CONTRACT.md) · [Engineering FAQ](ENGINEERING_FAQ.md) · [Qualification status](STATUS_AND_DISCLOSURE.md) · [Evidence access and rights](EVIDENCE_ACCESS_AND_IP.md).

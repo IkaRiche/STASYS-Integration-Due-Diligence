@@ -14,6 +14,10 @@ For the numerical scope of the public evidence, see [mission conduct](MISSION_CO
 
 **Morphic Navigation:** [scoped digital PoC](MORPHIC_NAVIGATION_EVIDENCE.md) for relative-goal navigation without GNSS input under declared conditions. STM32 porting R&D in progress. No complete sensor, real environment, MCU or platform qualification; no claim of a released navigation product.
 
+## Product interface qualification
+
+The [G5-ICD acceptance register](PRODUCT_INTERFACE_QUALIFICATION.md) separates the portfolio's actual experimental interfaces, offline evidence exchange and build-specific production acceptance. A scoped evaluation can proceed under a separate agreed charter; a supported integration pilot requires an accepted implementation-specific contract.
+
 ## Proprietary boundary
 
 Internal computation topology, program structure, source code, algorithmic implementation, experimental datasets, detailed architectural composition and hardware pin-level integration remain outside this public package. Selected owner-operated demonstrations and external acceptance tests may be discussed independently of access to these materials.

@@ -48,7 +48,7 @@ This is a **canonical Morphic AI research objective**, not a claimed complete fo
 
 **Proposed review path:** a source-qualified native demonstration under owner control, evaluator-selected permitted challenge cases, independent observation and matched conventional reference, with frozen build and trace provenance. Resource claims are made only on an equivalent **complete** subsystem.
 
-[Component I/O and data formats](COMPONENT_IO_FORMATS.md) · [External data contract](EXTERNAL_INTERFACE_CONTRACT.md) · [Black-box test protocol](BLACKBOX_EVALUATION_PROTOCOL.md) · [Evidence/IP policy](EVIDENCE_ACCESS_AND_IP.md).
+[Component I/O and data formats](COMPONENT_IO_FORMATS.md) · [Product interface qualification](PRODUCT_INTERFACE_QUALIFICATION.md) · [External data contract](EXTERNAL_INTERFACE_CONTRACT.md) · [Black-box test protocol](BLACKBOX_EVALUATION_PROTOCOL.md) · [Evidence/IP policy](EVIDENCE_ACCESS_AND_IP.md).
 
 ## Decision sought
 

@@ -26,7 +26,7 @@
 
 ## Direct answers to the computational engineering questions
 
-**Where are the exact data examples?** [Component I/O and data formats](COMPONENT_IO_FORMATS.md) gives the component-specific data categories, typed JSON review records and existing interface maturity. The proposed record format is for offline and non-actuating evaluation; the production ICD is a separate deliverable.
+**Where are the exact data examples?** [Component I/O and data formats](COMPONENT_IO_FORMATS.md) gives the component-specific data categories, typed JSON review records and existing interface maturity. The versioned offline record format includes a normative JSON Schema, complete example records and conformance checks. A production ICD remains a build-specific release deliverable. [G5-ICD qualification register](PRODUCT_INTERFACE_QUALIFICATION.md) maps the ten acceptance requirements and next decisions to each component.
 
 **What mathematics runs inside?** The LMA research objective describes lawful native state evolution with a bounded observable readout: `O(t+1)=Phi_G(O(t),E(t)); D(t)=R(O(t+1))`. This explains the computational principle, not the protected algebraic operators or a published common binary runtime. [Mechanism paper](COMPUTATIONAL_PRINCIPLES.md).
 

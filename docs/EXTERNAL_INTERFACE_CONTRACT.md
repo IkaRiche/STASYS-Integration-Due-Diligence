@@ -3,7 +3,7 @@
 
 This document answers **"What data does STASYS need, what does it produce, and who is responsible for the actual outcome?"** It specifies a *candidate semantic envelope* for an integrated system-level evaluation. It is **not** an existing binary ABI, Rust struct, published MAVLink dialect, delivered driver, or evidence that every function below is implemented in one runtime.
 
-For concrete component-by-component input/output descriptions, field types and JSON review records, see [Component I/O and data formats](COMPONENT_IO_FORMATS.md).
+For concrete component-by-component input/output descriptions, a versioned JSON Schema and complete offline review records, see [Component I/O and data formats](COMPONENT_IO_FORMATS.md). For product-specific acceptance requirements and evidence status, see [G5-ICD](PRODUCT_INTERFACE_QUALIFICATION.md).
 
 ## 1. External responsibility model
 

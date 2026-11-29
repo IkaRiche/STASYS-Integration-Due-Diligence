@@ -1,0 +1,1099 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:stasys:review:0.2",
+  "title": "STASYS offline evidence exchange v0.2",
+  "description": "Post-hoc records from isolated civilian fixtures or read-only lab observations. Not a command protocol or a native API.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "component",
+    "kind",
+    "case_id",
+    "seq",
+    "time_ms",
+    "source_id",
+    "validity",
+    "data"
+  ],
+  "properties": {
+    "schema": {
+      "const": "stasys-review/0.2"
+    },
+    "component": {
+      "enum": [
+        "tmc",
+        "drc",
+        "morphic_vision",
+        "morphic_navigation",
+        "morphic_ai",
+        "guardian_veil",
+        "stasysos"
+      ]
+    },
+    "kind": {
+      "enum": [
+        "input",
+        "output",
+        "independent_observation"
+      ]
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 96,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+    },
+    "seq": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2147483647
+    },
+    "time_ms": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2147483647
+    },
+    "source_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 96,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+    },
+    "validity": {
+      "enum": [
+        "valid",
+        "degraded",
+        "unavailable",
+        "stale",
+        "rejected"
+      ]
+    },
+    "data": {
+      "type": "object"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "tmc"
+          },
+          "kind": {
+            "const": "input"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "fixture_objective_id",
+              "completion_criterion",
+              "observation_quality",
+              "fixture_observation_count",
+              "previous_outcome"
+            ],
+            "properties": {
+              "fixture_objective_id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "completion_criterion": {
+                "enum": [
+                  "independently_recorded_fixture_completion"
+                ]
+              },
+              "observation_quality": {
+                "enum": [
+                  "valid",
+                  "degraded",
+                  "unavailable",
+                  "stale",
+                  "rejected"
+                ]
+              },
+              "fixture_observation_count": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 2147483647
+              },
+              "previous_outcome": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "observed",
+                      "not_observed",
+                      "inconclusive"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "tmc"
+          },
+          "kind": {
+            "const": "output"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "disposition",
+              "recorded_proposal_labels",
+              "trace_ref"
+            ],
+            "properties": {
+              "disposition": {
+                "enum": [
+                  "proposal",
+                  "hold",
+                  "refusal",
+                  "complete_marker"
+                ]
+              },
+              "recorded_proposal_labels": {
+                "type": "array",
+                "maxItems": 32,
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 96,
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+                }
+              },
+              "trace_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "tmc"
+          },
+          "kind": {
+            "const": "independent_observation"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "result",
+              "criterion_met",
+              "evidence_ref"
+            ],
+            "properties": {
+              "result": {
+                "enum": [
+                  "observed",
+                  "not_observed",
+                  "inconclusive"
+                ]
+              },
+              "criterion_met": {
+                "anyOf": [
+                  {
+                    "type": "boolean"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "evidence_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "drc"
+          },
+          "kind": {
+            "const": "input"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "capture_ref",
+              "recorded_frame_count",
+              "recorded_transport"
+            ],
+            "properties": {
+              "capture_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "recorded_frame_count": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 2147483647
+              },
+              "recorded_transport": {
+                "enum": [
+                  "uart_mavlink_v2",
+                  "other_bench_capture"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "drc"
+          },
+          "kind": {
+            "const": "output"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "capture_ref",
+              "recorded_disposition",
+              "observed_output"
+            ],
+            "properties": {
+              "capture_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "recorded_disposition": {
+                "enum": [
+                  "forwarded",
+                  "denied",
+                  "dropped",
+                  "recovery_state",
+                  "unknown"
+                ]
+              },
+              "observed_output": {
+                "enum": [
+                  "present",
+                  "absent",
+                  "not_observed"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "drc"
+          },
+          "kind": {
+            "const": "independent_observation"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "result",
+              "evidence_ref"
+            ],
+            "properties": {
+              "result": {
+                "enum": [
+                  "observed",
+                  "not_observed",
+                  "inconclusive"
+                ]
+              },
+              "evidence_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "morphic_vision"
+          },
+          "kind": {
+            "const": "input"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "sample_ref",
+              "observation_origin",
+              "quality"
+            ],
+            "properties": {
+              "sample_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "observation_origin": {
+                "enum": [
+                  "synthetic_fixture"
+                ]
+              },
+              "quality": {
+                "enum": [
+                  "valid",
+                  "degraded",
+                  "unavailable",
+                  "stale",
+                  "rejected"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "morphic_vision"
+          },
+          "kind": {
+            "const": "output"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "descriptor_ref",
+              "descriptor_status",
+              "trace_ref"
+            ],
+            "properties": {
+              "descriptor_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "descriptor_status": {
+                "enum": [
+                  "valid",
+                  "degraded",
+                  "unavailable",
+                  "stale",
+                  "rejected"
+                ]
+              },
+              "trace_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "morphic_vision"
+          },
+          "kind": {
+            "const": "independent_observation"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "result",
+              "evidence_ref"
+            ],
+            "properties": {
+              "result": {
+                "enum": [
+                  "observed",
+                  "not_observed",
+                  "inconclusive"
+                ]
+              },
+              "evidence_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "morphic_navigation"
+          },
+          "kind": {
+            "const": "input"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "fixture_ref",
+              "model_domain",
+              "initial_relation_present",
+              "qualified_observations_present"
+            ],
+            "properties": {
+              "fixture_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "model_domain": {
+                "enum": [
+                  "planar",
+                  "three_dimensional"
+                ]
+              },
+              "initial_relation_present": {
+                "type": "boolean"
+              },
+              "qualified_observations_present": {
+                "type": "boolean"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "morphic_navigation"
+          },
+          "kind": {
+            "const": "output"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "disposition",
+              "trace_ref"
+            ],
+            "properties": {
+              "disposition": {
+                "enum": [
+                  "proposal",
+                  "hold",
+                  "refusal"
+                ]
+              },
+              "trace_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "morphic_navigation"
+          },
+          "kind": {
+            "const": "independent_observation"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "arrival_status",
+              "evidence_ref"
+            ],
+            "properties": {
+              "arrival_status": {
+                "enum": [
+                  "observed",
+                  "not_observed",
+                  "inconclusive"
+                ]
+              },
+              "evidence_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "morphic_ai"
+          },
+          "kind": {
+            "const": "input"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "observation_ref",
+              "prior_episode_ref",
+              "observation_quality"
+            ],
+            "properties": {
+              "observation_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "prior_episode_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "observation_quality": {
+                "enum": [
+                  "valid",
+                  "degraded",
+                  "unavailable",
+                  "stale",
+                  "rejected"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "morphic_ai"
+          },
+          "kind": {
+            "const": "output"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "behavior_label",
+              "trace_ref"
+            ],
+            "properties": {
+              "behavior_label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "trace_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "morphic_ai"
+          },
+          "kind": {
+            "const": "independent_observation"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "result",
+              "evidence_ref"
+            ],
+            "properties": {
+              "result": {
+                "enum": [
+                  "observed",
+                  "not_observed",
+                  "inconclusive"
+                ]
+              },
+              "evidence_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "guardian_veil"
+          },
+          "kind": {
+            "const": "input"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "fixture_ref",
+              "local_observation_ref",
+              "observation_quality"
+            ],
+            "properties": {
+              "fixture_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "local_observation_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "observation_quality": {
+                "enum": [
+                  "valid",
+                  "degraded",
+                  "unavailable",
+                  "stale",
+                  "rejected"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "guardian_veil"
+          },
+          "kind": {
+            "const": "output"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "recorded_behavior_label",
+              "trace_ref"
+            ],
+            "properties": {
+              "recorded_behavior_label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "trace_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "guardian_veil"
+          },
+          "kind": {
+            "const": "independent_observation"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "result",
+              "evidence_ref"
+            ],
+            "properties": {
+              "result": {
+                "enum": [
+                  "observed",
+                  "not_observed",
+                  "inconclusive"
+                ]
+              },
+              "evidence_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "stasysos"
+          },
+          "kind": {
+            "const": "input"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "event_log_ref",
+              "reference_trace_ref",
+              "recorded_event_count"
+            ],
+            "properties": {
+              "event_log_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "reference_trace_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              },
+              "recorded_event_count": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 2147483647
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "stasysos"
+          },
+          "kind": {
+            "const": "output"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "comparison",
+              "compared_record_count",
+              "trace_ref"
+            ],
+            "properties": {
+              "comparison": {
+                "enum": [
+                  "match",
+                  "divergence",
+                  "inconclusive"
+                ]
+              },
+              "compared_record_count": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 2147483647
+              },
+              "trace_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "component": {
+            "const": "stasysos"
+          },
+          "kind": {
+            "const": "independent_observation"
+          }
+        },
+        "required": [
+          "component",
+          "kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "result",
+              "evidence_ref"
+            ],
+            "properties": {
+              "result": {
+                "enum": [
+                  "observed",
+                  "not_observed",
+                  "inconclusive"
+                ]
+              },
+              "evidence_ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 96,
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
