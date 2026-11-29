@@ -4,7 +4,7 @@
 <p align="center"><strong>Dependable autonomy. Deterministic computing. Verifiable decisions.</strong></p>
 <p align="center">Product development · Experimental evidence · Integration due diligence</p>
 
-<p align="center"><a href="README_RU.md">Русская версия</a> · <a href="#technology-portfolio">Technology portfolio</a> · <a href="docs/INTEGRATOR_DECISION_BRIEF.md">Engineering brief</a> · <a href="docs/INTEGRATED_EVIDENCE_MATRIX.md">Evidence</a></p>
+<p align="center"><a href="README_RU.md">Русская версия</a> · <a href="#technology-portfolio">Technology portfolio</a> · <a href="docs/COMPONENT_IO_FORMATS.md">Inputs / outputs</a> · <a href="docs/INTEGRATOR_DECISION_BRIEF.md">Engineering brief</a> · <a href="docs/INTEGRATED_EVIDENCE_MATRIX.md">Evidence</a></p>
 <p align="center"><a href="https://github.com/IkaRiche/STASYS-Integration-Due-Diligence/actions/workflows/validate.yml"><img src="https://github.com/IkaRiche/STASYS-Integration-Due-Diligence/actions/workflows/validate.yml/badge.svg" alt="Documentation integrity workflow"></a></p>
 
 STASYS develops proprietary computing technologies for dependable civilian automation and autonomous systems. Its portfolio brings together reproducible decision-making, independent safety boundaries, perception, adaptive computation, navigation and decentralized cooperation.
@@ -124,6 +124,8 @@ The proposed responsibility model preserves the existing controller's physical e
 [Recorded digital session](https://tmc.stasysos.eu/lab) · [Civil K-01 briefing](docs/CIVIL_K01_PRE_READ.md)
 
 ## Technical due diligence
+
+**[Component inputs, outputs and concrete data examples](docs/COMPONENT_IO_FORMATS.md)** — engineering review format for all portfolio technologies, with typed JSON examples and a clear distinction between established evidence and the proposed production interface.
 
 | Review topic | Documents |
 |:--|:--|

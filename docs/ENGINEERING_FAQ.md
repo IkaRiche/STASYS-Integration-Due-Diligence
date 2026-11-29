@@ -1,6 +1,6 @@
 # Engineering FAQ — for the existing-platform integration call
 
-**What exactly are we evaluating?** One proprietary **integrated onboard computing capability** intended to consolidate mission continuity, bounded perception/decision functions, independent command assurance and offline forensic replay; a separate leaderless cooperation capability is part of the same system-level evaluation. Demonstrated component evidence exists, but combined product qualification and one/two-board packaging are not yet established.
+**What exactly are we evaluating?** A portfolio of proprietary computing technologies. An optional combined integration assessment considers mission continuity, bounded perception/decision functions, independent command assurance, offline forensic replay and local cooperation. Demonstrated component evidence exists, but combined product qualification and one/two-board packaging are not yet established.
 
 **Will the flight controller remain authoritative?** Yes: existing physical stabilization, navigation execution and failsafe decisions retain independent authority. The evaluation may test whether other computing responsibilities can be consolidated without reducing actual safety or relying on a hidden external solver.
 
@@ -25,6 +25,8 @@
 **Can you show that the whole stack is lighter/faster/more reliable?** Not yet as a verified integrated comparison. That requires measurements of both complete stacks under matched function, inputs, safety requirements and environmental conditions; disclosing internal algorithms is not necessary for an external input/output comparison.
 
 ## Direct answers to the computational engineering questions
+
+**Where are the exact data examples?** [Component I/O and data formats](COMPONENT_IO_FORMATS.md) gives the component-specific data categories, typed JSON review records and existing interface maturity. The proposed record format is for offline and non-actuating evaluation; the production ICD is a separate deliverable.
 
 **What mathematics runs inside?** The LMA research objective describes lawful native state evolution with a bounded observable readout: `O(t+1)=Phi_G(O(t),E(t)); D(t)=R(O(t+1))`. This explains the computational principle, not the protected algebraic operators or a published common binary runtime. [Mechanism paper](COMPUTATIONAL_PRINCIPLES.md).
 

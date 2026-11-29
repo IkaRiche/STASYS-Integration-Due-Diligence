@@ -4,7 +4,7 @@
 <p align="center"><strong>Надёжная автономность. Детерминированные вычисления. Проверяемые решения.</strong></p>
 <p align="center">Разработка продуктов · Экспериментальные доказательства · Инженерная экспертиза</p>
 
-<p align="center"><a href="README.md">English</a> · <a href="#портфель-технологий">Портфель технологий</a> · <a href="docs/INTEGRATOR_DECISION_BRIEF.md">Инженерный обзор (EN)</a> · <a href="docs/INTEGRATED_EVIDENCE_MATRIX.md">Доказательства (EN)</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="#портфель-технологий">Портфель технологий</a> · <a href="docs/COMPONENT_IO_FORMATS.md">Входы / выходы (EN)</a> · <a href="docs/INTEGRATOR_DECISION_BRIEF.md">Инженерный обзор (EN)</a> · <a href="docs/INTEGRATED_EVIDENCE_MATRIX.md">Доказательства (EN)</a></p>
 <p align="center"><a href="https://github.com/IkaRiche/STASYS-Integration-Due-Diligence/actions/workflows/validate.yml"><img src="https://github.com/IkaRiche/STASYS-Integration-Due-Diligence/actions/workflows/validate.yml/badge.svg" alt="Проверка целостности документации"></a></p>
 
 STASYS разрабатывает проприетарные вычислительные технологии для надёжной гражданской автоматизации и автономных систем. Портфель объединяет воспроизводимое принятие решений, независимые контуры безопасности, восприятие, адаптивные вычисления, навигацию и децентрализованное взаимодействие.
@@ -124,6 +124,8 @@ STASYS разрабатывает проприетарные вычислите�
 [Запись цифрового сеанса](https://tmc.stasysos.eu/lab) · [Описание Civil K-01 (EN)](docs/CIVIL_K01_PRE_READ.md)
 
 ## Техническая экспертиза
+
+**[Входы, выходы и конкретные форматы данных (EN)](docs/COMPONENT_IO_FORMATS.md)** — инженерный обзор всех компонентов, примеры типизированных JSON-записей для оценки и разделение подтверждённых форматов и будущих промышленных интерфейсов.
 
 | Направление экспертизы | Документы |
 |:--|:--|
