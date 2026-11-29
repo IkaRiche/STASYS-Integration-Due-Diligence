@@ -4,7 +4,7 @@
 
 **Status: scoped digital PoC established. STM32 porting R&D in progress.**
 
-Relative-goal navigation without GNSS input, for evaluation as a proprietary STASYS capability in civilian mobile robotics. The intended product helps a platform continue toward an initially specified relative destination when absolute satellite positioning is unavailable, subject to sufficient valid local observations. It is a distinct product development line within the existing STASYS integration proposition, not a released standalone firmware package or a separately agreed commercial offer.
+Relative-goal navigation without GNSS input, for evaluation as a proprietary STASYS capability in civilian mobile robotics. The intended product helps a platform continue toward an initially specified relative destination when absolute satellite positioning is unavailable, subject to sufficient valid local observations. It is a distinct product development line in the STASYS portfolio, also relevant to combined integration, not a released standalone firmware package or a separately agreed commercial offer.
 
 ## 1. What is established today
 

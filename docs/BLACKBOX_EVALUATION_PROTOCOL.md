@@ -5,7 +5,7 @@
 
 Let a technically qualified integrator **touch the actual native computation**, choose bounded challenge conditions and independently observe the result **without receiving** STASYS source code, firmware, internal morphology, algebraic operators, unrestricted programmatic query access or platform command authority.
 
-The test objective is to assess a **single integrated system-level commercial hypothesis**: can STASYS materially reduce the complete onboard computing footprint while preserving required useful civil functions and independent safety?
+For combined integration, the test objective is to assess a **system-level commercial hypothesis**: can STASYS materially reduce the complete onboard computing footprint while preserving required useful civil functions and independent safety?
 
 This protocol is proposed. No deployed buyer self-service laboratory, complete multi-function native binary or platform-qualified pilot is asserted here.
 

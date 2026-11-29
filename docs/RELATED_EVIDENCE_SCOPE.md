@@ -1,6 +1,6 @@
 # Integrated autonomy — evidence scope by buyer outcome
 
-The commercial question is **whole-system usefulness and resource savings**, not separate component sales. Existing source-owned research evidence is retained in its original owners. It cannot be added together to manufacture an end-to-end integrated PASS.
+For a combined integration assessment, the commercial question is **whole-system usefulness and resource savings**. Each portfolio technology retains its own evidence. Existing source-owned research evidence is retained in its original owners. It cannot be added together to manufacture an end-to-end integrated PASS.
 
 The public evidence below is an **external-function summary**: no source code, internal composition, algorithmic state or low-level control law is disclosed. Neither the 1,501-record TMC session nor an STM32 decision timing automatically transfers to any other component.
 

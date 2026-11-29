@@ -1,7 +1,7 @@
 # STASYS — Integrated Evidence Matrix for Technical Evaluation
 **External engineering summary · Updated 29 November 2026 · Evidence-backed claims vs product objectives**
 
-> **The buyer is evaluating one system-level capability**, not buying a collection of parts. Results from separate research lines cannot be added together to imply a verified fully integrated product. This matrix is intentionally limited to **observable external behavior** and sanitized custody identifiers. Detailed test vectors, algorithms, firmware and raw private records remain under owner control.
+> **The STASYS portfolio comprises distinct technology lines.** Combined integration is a separate system-level evaluation. Results from separate research lines cannot be added together to imply a verified fully integrated product. This matrix is intentionally limited to **observable external behavior** and sanitized custody identifiers. Detailed test vectors, algorithms, firmware and raw private records remain under owner control.
 
 ## 1. Buyer outcomes: evidence and qualification ceiling
 
