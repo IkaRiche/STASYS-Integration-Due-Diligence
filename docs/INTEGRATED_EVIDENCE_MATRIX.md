@@ -1,5 +1,5 @@
 # STASYS — Integrated Evidence Matrix for Technical Evaluation
-**External engineering summary · 24 November 2026 · Evidence-backed claims vs product objectives**
+**External engineering summary · Updated 29 November 2026 · Evidence-backed claims vs product objectives**
 
 > **The buyer is evaluating one system-level capability**, not buying a collection of parts. Results from separate research lines cannot be added together to imply a verified fully integrated product. This matrix is intentionally limited to **observable external behavior** and sanitized custody identifiers. Detailed test vectors, algorithms, firmware and raw private records remain under owner control.
 
@@ -7,7 +7,7 @@
 
 | Desired integrated result | Closest available evidence | What it supports today | Not yet established |
 |:--|:--|:--|:--|
-| Mission continuity under missing/degraded GNSS and communications | TMC scoped native and embedded decision traces; one [1,501-record digital session](MISSION_CONDUCT_EVIDENCE.md) | Bounded mission-state continuity and intent/refusal behavior for tested inputs | GPS-independent localization, completed physical route, EW robustness, generic mission success |
+| Mission continuity under missing/degraded GNSS and communications | TMC scoped traces; [Morphic Navigation digital PoC](MORPHIC_NAVIGATION_EVIDENCE.md) | Separate bounded mission-state continuity and relative-goal navigation without GNSS input in registered digital models | Absolute GNSS-independent localization, integrated mission continuation, completed physical route, communications-loss or interference resilience |
 | Perception / object continuity with a smaller computing footprint | Morphic Vision local-only **synthetic** perception tests, occlusion and replay interventions | Scoped deterministic response to supplied local observation/degradation primitives | Camera-to-descriptor pipeline, detection/tracking quality on real data, elimination of external vision processors |
 | Collision / terrain safety | Independent flight-controller safety authority is explicitly retained; DRC embedded gate separate evidence | Constrained externally authorized outputs and command-path denial in tested channels | End-to-end physical obstacle/terrain detection or avoidance by integrated STASYS |
 | Offline reproduction and causal accountability | StasysOS replay/trace tooling; TMC matching run traces; DRC captured real UART events | Scoped software trace reproduction and selected hardware output observation | Whole-flight multimodule reconstruction, completeness of sensor evidence, human-explainable internal causal proof for each result |
@@ -51,6 +51,15 @@ The internal hardware corpus includes original raw UART captures, machine summar
 - Scoped digital experiments established that previous lawful interaction can acquire a persistent operative change that causally affects later action under matched current observations.
 - The current **Original80 sequential functional 3D A→B→C\*** target, broad generalization and complete product-level autonomous decision capability remain unqualified.
 
+### Morphic Navigation — relative-goal digital PoC
+
+- 96/96 registered planar primary continuations and 64/64 3D primary continuations arrived. Matched branches are included; these are not independent reliability samples.
+- In a restricted single-sphere class: 6/6 native arrivals versus 4/6 for each of two conventional comparator groups. The comparator was faster in the four common successful scenes; no general superiority is claimed.
+- 4/4 bounded-observation arrivals and 6/6 expected missing-channel qualification refusals; not physical sensor failure or safe-stop qualification.
+- STM32 porting R&D in progress; the complete resource budget, sensor minima, broader environment qualification and physical pilot remain open.
+
+[Product evidence and controlled assessment scope](MORPHIC_NAVIGATION_EVIDENCE.md).
+
 ### Guardian Veil — decentralized functional cooperation
 
 - The original digital line is **CLOSED / FROZEN_FUNCTIONALLY_ESTABLISHED** at its scoped level: local protective causal loop, multi-node composition, held-out benefit and resilience in the tested fault family.
@@ -66,6 +75,7 @@ The internal hardware corpus includes original raw UART captures, machine summar
 | DRC physical command-path evidence | This sanitized matrix, plus a **controlled owner-operated live hardware demonstration** | Original F411/Matek UART and H723 logs retained privately; no public source release |
 | Morphic Vision synthetic research | This matrix; signed-off sanitized test demonstration to be prepared | Source-owned scientific test and raw evidence retained privately |
 | Morphic AI native causal evidence | This matrix; scoped input/outcome comparison to be curated | Source-owned experiments and material-causality evidence retained privately |
+| Morphic Navigation digital PoC | [Product evidence record](MORPHIC_NAVIGATION_EVIDENCE.md) | Original frozen digital tests and independent audits retained privately; no public source or runtime release |
 | Guardian Veil digital cooperation | This matrix; controlled digital causal playback to be curated | Frozen digital evidence and exact controls retained privately |
 | End-to-end buyer baseline | [Black-box evaluation protocol](BLACKBOX_EVALUATION_PROTOCOL.md) | **Not executed** on the partner platform |
 

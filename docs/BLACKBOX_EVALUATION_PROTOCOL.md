@@ -67,6 +67,13 @@ A result labeled `PASS_REVIEW_ONLY` is a source/document review, **not** a new i
 
 **No new combined scientific result is created merely by showing A–D on one dashboard.** Full system-level integration requires its own preregistered experiment with a distinct, legitimate research question.
 
+### E. Morphic Navigation — scoped digital relative-goal continuation
+
+- **Available evidence:** [Morphic Navigation product evidence](MORPHIC_NAVIGATION_EVIDENCE.md), including separate planar, 3D, single-sphere and bounded-observation matrices.
+- **Proposed controlled review:** use owner-operated digital evaluation within the qualified domain, reviewer-selected permitted challenges, independent arrival measurement and matched reference with identical admitted information. Preserve original denominators and missing-channel controls.
+- **Required boundary:** initial relative direction and magnitude, sufficient valid local observations, independent execution authority and no evaluator-supplied route or success decision.
+- **No inference:** information-free navigation, actual GNSS-outage or physical sensor tests, general obstacle avoidance, STM32 performance or field readiness. The MCU port is R&D in progress. This review is not represented as a completed partner evaluation.
+
 ## 5. Test integrity manifest (external)
 
 Each authorized run should preserve:

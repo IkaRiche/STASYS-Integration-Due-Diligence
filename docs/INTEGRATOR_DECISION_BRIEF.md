@@ -1,5 +1,5 @@
 # STASYS — Integrator Decision Brief
-**Technical discussion package · 24 November 2026**
+**Technical discussion package · updated 29 November 2026**
 
 ## The engineering decision
 
@@ -38,6 +38,7 @@ This is a **canonical Morphic AI research objective**, not a claimed complete fo
 | TMC digital + target-lab results | Qualified bounded mission decisions and selected hardware recomputation | Not an entire GNSS-independent mission |
 | Morphic Vision | Synthetic local perception and degradation response | Not live camera software replacement |
 | Morphic AI | Scoped causal acquired-state digital behavior | Not general completed autonomy |
+| [Morphic Navigation](MORPHIC_NAVIGATION_EVIDENCE.md) | Bounded digital relative-goal navigation without GNSS input; 96/96 planar and 64/64 3D primary continuations; STM32 porting R&D in progress | Not qualified physical navigation, sensor minima or MCU deployment |
 | Guardian Veil | Scoped leaderless local causal digital cooperation and effect | Not real deployed multi-vehicle protection |
 | StasysOS / separate logs | Scoped deterministic replay and trace integrity work | Not complete real-mission causal forensic reconstruction |
 

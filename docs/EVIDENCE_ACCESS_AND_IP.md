@@ -17,6 +17,7 @@ A technically serious integrator can obtain **testable external claims, genuine 
 | Embedded TMC recomputation measurement | **YES**, public summary | [Timing](TIMING_EVIDENCE.md) |
 | DRC hardware result matrix | **YES**, sanitized overview | [Integrated evidence](INTEGRATED_EVIDENCE_MATRIX.md#drc--physical-command-path-assurance) |
 | Morphic Vision and Morphic AI scientific qualifications | **YES**, scoped sanitized statements | [Integrated evidence](INTEGRATED_EVIDENCE_MATRIX.md) |
+| Morphic Navigation | **YES**, scoped digital PoC evidence summary; no firmware or raw private logs | [Product evidence](MORPHIC_NAVIGATION_EVIDENCE.md) |
 | Guardian Veil local digital cooperation | **YES**, scoped sanitized statements | [Integrated evidence](INTEGRATED_EVIDENCE_MATRIX.md) |
 | Self-service live black-box lab | **NO**, protocol only | [Proposed evaluation](BLACKBOX_EVALUATION_PROTOCOL.md) |
 | Integrated one/two-board resource scorecard | **NOT MEASURED** | [Evaluation protocol metrics](BLACKBOX_EVALUATION_PROTOCOL.md#6-comparative-scorecard) |

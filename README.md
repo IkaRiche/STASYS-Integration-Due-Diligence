@@ -72,6 +72,16 @@ This is a **technical pre-read for system integrators**, not an offer of source 
 </tr>
 </table>
 
+## New product development — Morphic Navigation
+
+**Scoped digital PoC established · STM32 porting R&D in progress.**
+
+Relative-goal navigation without GNSS input has been demonstrated in bounded digital planar and three-dimensional models. The evidence includes 96/96 registered planar continuations, 64/64 registered 3D continuations, a restricted single-sphere comparison and bounded observation/missing-channel controls. Initial relative direction and magnitude plus sufficient admitted local observations are required. No physical navigation or MCU qualification is claimed.
+
+**[Morphic Navigation — product evidence and qualification roadmap →](docs/MORPHIC_NAVIGATION_EVIDENCE.md)**
+
+This product development line supports the existing system-level integration proposition; it is not evidence of an already integrated multi-function deployment.
+
 ## A defined engineering case — Civil K-01
 
 **Civil K-01 is one mission-continuity evaluation scenario, not an all-function benchmark or an independently validated distributed protective deployment.**
@@ -144,6 +154,7 @@ The diagram illustrates **the mission-conduct seam only**, not the complete Morp
 
 ## Public evidence
 
+- [Morphic Navigation evidence](docs/MORPHIC_NAVIGATION_EVIDENCE.md): bounded digital navigation without GNSS input, matched comparator, sensor and STM32 development status.
 - [Mission conduct evidence](docs/MISSION_CONDUCT_EVIDENCE.md): what was observed in one continuous digital session, how the legacy offline corpus differs, and what remains unmeasured.
 - [Timing evidence](docs/TIMING_EVIDENCE.md): what the STM32 bench measured and why that result is not an end-to-end latency claim.
 - [Integrated capability boundaries](docs/RELATED_EVIDENCE_SCOPE.md): scoped Guardian Veil digital evidence, Morphic Vision, Morphic AI, DRC embedded hardware, and forensic replay; no automatic cross-component promotion.
@@ -156,4 +167,4 @@ Selected software and embedded-control mechanisms have controlled laboratory evi
 
 <p align="center"><strong>STASYS · EXTERNAL INTERFACES, CONTROLLED EVIDENCE, PROPRIETARY COMPUTATION</strong></p>
 
-<sub>Public technical pre-read · 23 November 2026 · <a href="LEGAL.md">Rights and restrictions</a></sub>
+<sub>Public technical pre-read · updated 29 November 2026 · <a href="LEGAL.md">Rights and restrictions</a></sub>

@@ -22,6 +22,12 @@ The public evidence below is an **external-function summary**: no source code, i
 
 **Evidence:** scoped acquired-morphology and causally conditioned digital behavior. Full functional Original80 3D composition and a generally useful autonomous decision product remain separately unqualified. Distinct implementation abstractions must not be presented as theory-equivalent without proof.
 
+## Morphic Navigation — relative-goal navigation without GNSS input
+
+**Evidence:** scoped digital planar and 3D relative-goal arrival, restricted single-sphere comparison, bounded observation and missing-channel qualification controls. The initially supplied relative displacement includes magnitude and direction. Continued qualified observations are necessary; absolute world pose and destination remain with the independent laboratory observer.
+
+**Not yet demonstrated:** arbitrary sensor degradation, minimum equipment, full native spatial interface, environment-specific physical navigation, integrated STASYS mission or STM32 target performance. Embedded transfer R&D is in progress. See the [product evidence record](MORPHIC_NAVIGATION_EVIDENCE.md).
+
 ## DRC — embedded authority and continuity
 
 **Evidence:** physically measured embedded command-path handling exists on STM32 with real Matek/ArduPilot UART/MAVLink input, scoped physical forwarding and denial checks, watchdog/recovery and supervised reconnection tests. Resource and timing figures are **bench- and configuration-specific**. No claim of certified platform safety or a physically integrated all-component autonomy computer follows.

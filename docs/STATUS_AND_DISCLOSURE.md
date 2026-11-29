@@ -1,6 +1,6 @@
 # Evidence status, qualification and information access
 
-**The commercial goal is a whole-system integration evaluation.** The currently accepted TMC, DRC, Morphic Vision, Morphic AI and Guardian Veil results come from separate source-owned configurations. They do not constitute a verified single deployed autonomy product. See the [integrated evidence matrix](INTEGRATED_EVIDENCE_MATRIX.md), [proposed external contract](EXTERNAL_INTERFACE_CONTRACT.md) and [owner-controlled test protocol](BLACKBOX_EVALUATION_PROTOCOL.md).
+**The commercial goal is a whole-system integration evaluation.** The currently accepted TMC, DRC, Morphic Vision, Morphic AI, Morphic Navigation and Guardian Veil results come from separate source-owned configurations. They do not constitute a verified single deployed autonomy product. See the [integrated evidence matrix](INTEGRATED_EVIDENCE_MATRIX.md), [proposed external contract](EXTERNAL_INTERFACE_CONTRACT.md) and [owner-controlled test protocol](BLACKBOX_EVALUATION_PROTOCOL.md).
 
 This is a **controlled public integration overview**, not an independent scientific proof repository, a certified safety manual or a product release.
 
@@ -11,6 +11,8 @@ This is a **controlled public integration overview**, not an independent scienti
 This distinction is necessary for reliable procurement decisions. It does not authorize or imply claims about operational readiness or certification.
 
 For the numerical scope of the public evidence, see [mission conduct](MISSION_CONDUCT_EVIDENCE.md) and [timing](TIMING_EVIDENCE.md). [Related evidence tracks](RELATED_EVIDENCE_SCOPE.md) are assessed separately. Historical offline replays are not current TMC-run missions; a local compute measurement is not a platform latency measurement.
+
+**Morphic Navigation:** [scoped digital PoC](MORPHIC_NAVIGATION_EVIDENCE.md) for relative-goal navigation without GNSS input under declared conditions. STM32 porting R&D in progress. No complete sensor, real environment, MCU or platform qualification; no claim of a released navigation product.
 
 ## Proprietary boundary
 
