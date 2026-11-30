@@ -125,7 +125,7 @@ The proposed responsibility model preserves the existing controller's physical e
 
 ## Technical due diligence
 
-**[Component inputs, outputs and concrete data examples](docs/COMPONENT_IO_FORMATS.md)** — functional I/O register, strict offline data schema and parseable examples for every portfolio technology. [Product interface qualification](docs/PRODUCT_INTERFACE_QUALIFICATION.md) gives build-specific acceptance requirements and the [30 November offline verification register](docs/PRODUCT_INTERFACE_QUALIFICATION.md#offline-interface-verification--30-november-2026), including source-bound tests, negative findings and merge status.
+**[Component inputs, outputs and concrete data examples](docs/COMPONENT_IO_FORMATS.md)** — functional I/O register, strict offline data schema and parseable examples for every portfolio technology. [Product interface qualification](docs/PRODUCT_INTERFACE_QUALIFICATION.md) gives build-specific acceptance requirements and the [30 November offline verification register](docs/PRODUCT_INTERFACE_QUALIFICATION.md#offline-interface-verification--30-november-2026), including source-bound tests, negative findings and merge status. The [second-cycle update](docs/PRODUCT_INTERFACE_QUALIFICATION.md#second-cycle-offline-verification--30-november-2026) adds historical format lineage, implemented file/record reader checks and remaining compatibility gates.
 
 | Review topic | Documents |
 |:--|:--|
