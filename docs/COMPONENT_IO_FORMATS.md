@@ -160,3 +160,25 @@ Record the requested technology and intended civilian use, the exact source-owne
 For reproducibility, preserve the source-owned build identity, test configuration, original recorded inputs, independent output observations and applicable evidence hashes in controlled custody. The public sample file does not establish those facts for a real run.
 
 [Semantic contract](EXTERNAL_INTERFACE_CONTRACT.md) · [Engineering FAQ](ENGINEERING_FAQ.md) · [Qualification status](STATUS_AND_DISCLOSURE.md) · [Evidence access and rights](EVIDENCE_ACCESS_AND_IP.md).
+
+
+## 5. Verified passive profile contracts
+
+These are actual source-bound offline review interfaces, not the generic
+exchange envelope in section 3 and not native operational ICDs. See the
+[fourth-cycle qualification register](PRODUCT_INTERFACE_QUALIFICATION.md#fourth-cycle-offline-verification--30-november-2026)
+for precise source pins, CI and integration standing.
+
+| Profile | Actual input | Actual output / result | Checked boundary |
+|:--|:--|:--|:--|
+| DRC historical report readers | UTF-8 JSON object; separate original 13-field and refactored 10-field Rust data declarations | Typed passive report object; semantic JSON reserialization | Legacy declaration: 8 u32, 4 f64, 1 String. Later declaration: 3 u32, 2 optional u32, 4 optional f64, 1 String. Missing/null required fields, invalid unsigned values, duplicate recognized keys, malformed/trailing data and unrelated generations reject. Missing/null optional values serialize as null. Unknown fields are ignored by the derived reader. |
+| TMC archive identity reader | Path to preserved UTF-8 JSON manifest, at most 64 KiB; exactly one complete recorded identity key layout | Immutable review record: layout, recorded execution commit, run/job/artifact identifiers, recorded artifact digest, recorded toolchain string | Uses actual `run_id`/`job_id` or `workflow_run`/`job` metadata layouts. Positive exact integer IDs, recorded lowercase hex identifiers, nonempty recorded toolchain text. Mixed/incomplete layout, duplicates, malformed JSON and invalid representations reject. Not authenticity, replay or native input admission. |
+| Guardian Veil saved-record profiles | Existing pinned viewer index (v1), separate saved full-stack V2 record, Rust contract version 5 | Existing format-specific parsing/record checks | Viewer accepts own index; rejects wrong/missing version and unrelated summary. Full-stack generic JSON loader does not validate the version by itself. Existing historical record checks reject mismatched evidence. No interchange adapter or common ABI is implied. |
+| Morphic AI trace helper | Existing typed trace record or byte/integer input to its fingerprint helper | Finalized record or 32-byte deterministic fingerprint | Host tests preserve fields and check deterministic representation, not cryptographic authentication. Merged; final general main regression pending in the dated snapshot. |
+| Morphic Navigation archived-object reader | Preserved marked-object log, marker and independent expected count | Ordered JSON objects, or explicit error | 16 MiB / 100,000 record review limit; strict UTF-8, no duplicate keys or nonfinite numbers, malformed selected record/count mismatch rejects. Tested on the preserved 207 and 688 object sequences. Original historical incomplete reader unchanged. Pending integration. |
+| Morphic Vision synthetic type boundary | Existing Rust metadata record with fixed 64-element typed array and typed fingerprint/source annotation | Compile-time acceptance or expected diagnostic | 2 valid type examples, 7 compiler rejections. Not a data codec, proof of origin, sensor interface or stable memory/wire representation. |
+| StasysOS Offline Replay | Existing separately documented host-only input | Existing qualified host replay result | [Unchanged qualified profile](STASYSOS_OFFLINE_REPLAY_INTERFACE.md). |
+
+For an evidence-review engagement, the exact source-owned implementation and
+reproducible tests are the acceptance basis. Private raw records and source
+remain controlled; these descriptions are sanitized contract summaries only.
