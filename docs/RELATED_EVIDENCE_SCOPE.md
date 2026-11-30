@@ -4,7 +4,7 @@ For a combined integration assessment, the commercial question is **whole-system
 
 The public evidence below is an **external-function summary**: no source code, internal composition, algorithmic state or low-level control law is disclosed. Neither the 1,501-record TMC session nor an STM32 decision timing automatically transfers to any other component.
 
-The [30 November offline verification register](PRODUCT_INTERFACE_QUALIFICATION.md#offline-interface-verification--30-november-2026) records new evidence-helper and custody checks across the portfolio. Those checks are separate from the scientific behavior and historical physical observations below; they do not upgrade field or production readiness.
+The [30 November offline verification register](PRODUCT_INTERFACE_QUALIFICATION.md#offline-interface-verification--30-november-2026) records new evidence-helper and custody checks across the portfolio. Those checks are separate from the scientific behavior and historical physical observations below; they do not upgrade field or production readiness. The [second-cycle follow-up](PRODUCT_INTERFACE_QUALIFICATION.md#second-cycle-offline-verification--30-november-2026) records additional historical format and stored-record reader checks, including explicit negative findings.
 
 ## Guardian Veil — leaderless protective cooperation
 

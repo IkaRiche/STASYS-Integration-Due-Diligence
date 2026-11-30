@@ -20,7 +20,7 @@ A technically serious integrator can obtain **testable external claims, genuine 
 | Morphic Navigation | **YES**, scoped digital PoC evidence summary; no firmware or raw private logs | [Product evidence](MORPHIC_NAVIGATION_EVIDENCE.md) |
 | Guardian Veil local digital cooperation | **YES**, scoped sanitized statements | [Integrated evidence](INTEGRATED_EVIDENCE_MATRIX.md) |
 | StasysOS offline replay interface | **YES**, scoped host profile with implemented JSON and result contract | [Qualified offline replay profile](STASYSOS_OFFLINE_REPLAY_INTERFACE.md) |
-| Fresh scoped offline verification summary | **YES**, sanitized test counts, source revision identifiers and outstanding findings; source links may require authorization | [Dated register](PRODUCT_INTERFACE_QUALIFICATION.md#offline-interface-verification--30-november-2026) |
+| Fresh scoped offline verification summary | **YES**, sanitized test counts, source revision identifiers and outstanding findings; source links may require authorization | [Dated register](PRODUCT_INTERFACE_QUALIFICATION.md#offline-interface-verification--30-november-2026) · [Second cycle](PRODUCT_INTERFACE_QUALIFICATION.md#second-cycle-offline-verification--30-november-2026) |
 | Self-service live black-box lab | **NO**, protocol only | [Proposed evaluation](BLACKBOX_EVALUATION_PROTOCOL.md) |
 | Integrated one/two-board resource scorecard | **NOT MEASURED** | [Evaluation protocol metrics](BLACKBOX_EVALUATION_PROTOCOL.md#6-comparative-scorecard) |
 
