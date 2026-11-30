@@ -18,6 +18,8 @@ For the numerical scope of the public evidence, see [mission conduct](MISSION_CO
 
 The [G5-ICD acceptance register](PRODUCT_INTERFACE_QUALIFICATION.md) separates the portfolio's actual experimental interfaces, offline evidence exchange and build-specific production acceptance. A scoped evaluation can proceed under a separate agreed charter; a supported integration pilot requires an accepted implementation-specific contract.
 
+The [dated offline verification register](PRODUCT_INTERFACE_QUALIFICATION.md#offline-interface-verification--30-november-2026) distinguishes fresh implementation checks, merged changes, open reviews and a retained negative report-binding result. G5-ICD remains OPEN; none of these evidence-only checks is a new operational or physical qualification.
+
 ## Proprietary boundary
 
 Internal computation topology, program structure, source code, algorithmic implementation, experimental datasets, detailed architectural composition and hardware pin-level integration remain outside this public package. Selected owner-operated demonstrations and external acceptance tests may be discussed independently of access to these materials.

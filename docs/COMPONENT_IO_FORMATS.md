@@ -17,6 +17,8 @@ The STASYS portfolio contains different technology lines and qualified experimen
 
 Evidence: [mission conduct](MISSION_CONDUCT_EVIDENCE.md) · [embedded timing](TIMING_EVIDENCE.md) · [integrated evidence](INTEGRATED_EVIDENCE_MATRIX.md) · [navigation evidence](MORPHIC_NAVIGATION_EVIDENCE.md) · [related evidence](RELATED_EVIDENCE_SCOPE.md).
 
+**Fresh implementation checks (30 November):** the [offline interface verification register](PRODUCT_INTERFACE_QUALIFICATION.md#offline-interface-verification--30-november-2026) identifies exact source-owned helper profiles, synthetic metadata types, archive/record integrity tests and open findings. The checks do not certify the operational I/O table above or convert the generic evidence-exchange JSON into a native ABI.
+
 ## 2. TMC: a direct answer to the chief programmer
 
 **TMC is a mission-conduct computation, not simply a permission classifier.** Its meaningful mission proposals and completion markers are observable separately from execution permission and independently observed consequences.

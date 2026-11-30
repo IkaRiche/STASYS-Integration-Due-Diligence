@@ -1,5 +1,5 @@
 # STASYS — Integrated Evidence Matrix for Technical Evaluation
-**External engineering summary · Updated 29 November 2026 · Evidence-backed claims vs product objectives**
+**External engineering summary · Updated 30 November 2026 · Evidence-backed claims vs product objectives**
 
 > **The STASYS portfolio comprises distinct technology lines.** Combined integration is a separate system-level evaluation. Results from separate research lines cannot be added together to imply a verified fully integrated product. This matrix is intentionally limited to **observable external behavior** and sanitized custody identifiers. Detailed test vectors, algorithms, firmware and raw private records remain under owner control.
 
@@ -66,6 +66,10 @@ The internal hardware corpus includes original raw UART captures, machine summar
 - The original digital line is **CLOSED / FROZEN_FUNCTIONALLY_ESTABLISHED** at its scoped level: local protective causal loop, multi-node composition, held-out benefit and resilience in the tested fault family.
 - E006 has **PASS** for one bounded locally obtained functional consequence in a physics-only model fixture, with selective causal controls. It does not qualify real sensor hardware or general field performance.
 - No central scheduler, chosen leader or hidden host decision is admitted in the accepted local mechanism. This is a **mechanism boundary**, not a blanket performance claim.
+
+### Fresh offline engineering verification (30 November)
+
+TMC metadata tests, DRC archive diagnostics, Morphic Vision synthetic type checks, Morphic AI trace checks, Morphic Navigation archive restoration and Guardian Veil inert-record checks have now been exercised against source-owned implementations. The [dated verification register](PRODUCT_INTERFACE_QUALIFICATION.md#offline-interface-verification--30-november-2026) gives exact pinned revisions, test denominators, merge/CI states and the unresolved DRC producer-binding mismatch. No new hardware run or end-to-end operational result is credited to these checks. Prior scientific results remain in their original scopes.
 
 ## 3. Evidence categories and their owners
 

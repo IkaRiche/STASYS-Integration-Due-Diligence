@@ -1,5 +1,5 @@
 # STASYS — Product interface qualification
-**G5-ICD · Engineering acceptance register · 29 November 2026**
+**G5-ICD · Engineering acceptance register · 30 November 2026**
 
 This is the acceptance register for the external interfaces of the portfolio. It separates a documented functional boundary, a concrete offline review format, and a qualified implementation-specific product interface. A paid integration engagement must be scoped against the last of these, or explicitly contracted as interface-development work rather than an already supported integration.
 
@@ -32,7 +32,7 @@ Status vocabulary: **D** = documented in a scoped implementation/evidence record
 | Guardian Veil | P | P | P | P | O | O | P | O | P | O |
 | StasysOS | P | D | P | D | P | O | P | P | D | P |
 
-This register records accessible source-owned records and public evidence. The selected StasysOS offline profile has since passed implementation-level conformance and post-merge CI; it is recorded separately below. The portfolio-wide table does not imply broader deployment acceptance. It does not negate prior component experiments or prohibit a separately scoped evaluation of their demonstrated functions. **Production interface qualification remains open for every portfolio line.** No production ICD is released by this register.
+This register records accessible source-owned records and public evidence. Selected offline profiles now have implementation-level evidence, including merged changes, open reviews and negative findings. See the dated verification register below. The StasysOS profile is unchanged. The portfolio-wide table does not imply broader deployment acceptance. It does not negate prior component experiments or prohibit a separately scoped evaluation of their demonstrated functions. **Production interface qualification remains open for every portfolio line.** No production ICD is released by this register.
 
 ### TMC — mission conduct
 
@@ -88,6 +88,26 @@ This register records accessible source-owned records and public evidence. The s
 | StasysOS offline simulation-log/1 | D | D | D | D | D | N/A | D | P | D | D |
 
 I06 is N/A for a file-based profile with no real-time exchange requirement. I08 remains partial because runtime/resource measurements for a customer target are not established. I10 records implementation-level CI conformance, not an external laboratory replication or customer acceptance.
+
+## Offline interface verification — 30 November 2026
+
+The new engineering work is **limited to non-executing records, metadata, trace and archive integrity, and synthetic descriptor fixtures**. It does not change or requalify operational computation, motion, coordination, execution authority or the underlying scientific results. The source-owned repositories and CI records below are custody references; private links require authorized access. Tests are owner-side engineering checks, not independent buyer replication.
+
+| Line / exact scope | Fresh verification | Source / integration status | Remaining boundary |
+|:--|:--|:--|:--|
+| TMC — offline record metadata and file/text digest helpers | 1 existing and 9 new tests passed; the 9 new tests also passed post-merge CI. | [PR #60](https://github.com/IkaRiche/stasys-tmc-core/pull/60), merged `32919c8d335cf2c09f3d1b5b577d98364c04e4f4`; [main CI](https://github.com/IkaRiche/stasys-tmc-core/actions/runs/46449809330). | Scoped offline helpers only. The historical advisory API, newer native research and later experimental branch are separate generations. No native mission-runtime qualification. |
+| DRC / SRC — historical report custody | 5 diagnostic tests passed. Actual archive/producer field-set comparison failed: 13 archived fields versus 10 declared fields, 1 common name. | [PR #10](https://github.com/IkaRiche/DRC_Core/pull/10), merged `57e53e722596ecceab571de7fbbf66f082f66631`; [diagnostic CI](https://github.com/IkaRiche/DRC_Core/actions/runs/46450206247), [regression CI](https://github.com/IkaRiche/DRC_Core/actions/runs/46450206406) passed. | Negative result retained. Exact producing build or documented transformation is not established; separate historical bench observations are not re-adjudicated by this test. |
+| Morphic Vision — existing typed synthetic metadata | 75 host test entries completed (17 + 30 + 25 + 3), including 24 historical trivial placeholders; 51 other entries, including 3 new interface tests. Core-only embedded compilation passed. | [PR #274](https://github.com/IkaRiche/STASYS_ORGANISM/pull/274), merged `407eb9a6ccbbf5eda9e9ab137b82f21838adc11f`; [PR integration CI](https://github.com/IkaRiche/STASYS_ORGANISM/actions/runs/46450812216) and context gate passed; [post-merge CI](https://github.com/IkaRiche/STASYS_ORGANISM/actions/runs/46451166083) passed; branch retired with repository-state verification at `99b6890614d70f80d8bf53563314cd0229d2f02c`. | Host checks are not new physical tests. Source annotation is propagated, not authenticated. External encoding/admission and camera-facing ICD remain open. |
+| Morphic AI — existing offline trace-record helper | 8/8 host tests (3 existing + 5 new), targeted lint passed; 32-byte deterministic, non-cryptographic fingerprint and record preservation. | [PR #90](https://github.com/IkaRiche/MORPHIC_AI_1_0/pull/90), reviewed head `8b3d410f01e2988ba8cbfc4badef41d048900fb6`; local result, full CI and merge pending at this snapshot. | No inference about decision computation, collision resistance, stable wire format or native product interface. Embedded check was blocked by the missing target for the pinned Rust toolchain. |
+| Morphic Navigation — frozen evidence archives | 49/49 original files restored and verified (22 + 27); 4 synthetic archive-reader positive/corrupt-part controls passed. | Same [PR #90](https://github.com/IkaRiche/MORPHIC_AI_1_0/pull/90); [PR Python CI](https://github.com/IkaRiche/MORPHIC_AI_1_0/actions/runs/46449645644) Python job passed; full review pending. | Archive custody only; no new navigation execution, sensor qualification or physical result. |
+| Guardian Veil — inert evidence records | 3 record-binding tests passed locally and in dedicated CI; 2 additional existing replay/re-encoding tests passed locally. | [PR #203](https://github.com/IkaRiche/guardian-veil/pull/203), head `63ebe95076752fbc3bb1ed9a67b5ac21478e326d`; [record CI](https://github.com/IkaRiche/guardian-veil/actions/runs/46450654124) passed; [general CI](https://github.com/IkaRiche/guardian-veil/actions/runs/46450655122) failed on a separate test lint; not merged. | Evidence-only profile; broader repository qualification and related implementation-version reconciliation remain open. |
+| StasysOS — offline replay | Prior verified 20/20 interface and 158/158 TypeScript tests unchanged; no new modification or repeat run required for this record. | [Existing scoped replay interface](STASYSOS_OFFLINE_REPLAY_INTERFACE.md), `dbcce10b979e6ac078e273ad901bd432c53ceb44`, main CI 46425791360. | No expansion of the qualified host profile. |
+
+### Interpretation and next acceptance decisions
+
+The actual interfaces exercised here are existing implementation helpers or existing synthetic metadata types, not newly designed native input/output schemas. For TMC, input-record serialization and SHA-256 helpers were tested on benign fixtures; metadata flags are descriptive and Python record construction does not enforce a strict runtime type contract. For Morphic Vision, existing typed input/output fields are bound by the new tests, but no stable native memory layout or wire format is asserted. For Morphic AI and Veil, fingerprint or record equality is evidence preservation, not proof of causal behavior or cryptographic authentication. Archive restoration verifies preserved bytes, not the execution that originally produced them.
+
+These results do not raise any product-wide I01–I10 cell to accepted. Each remaining production acceptance item still needs the applicable implementation-specific evidence and a separately agreed scope. **G5-ICD remains OPEN.**
 
 ## Commercial acceptance boundary
 
