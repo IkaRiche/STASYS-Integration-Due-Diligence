@@ -19,6 +19,7 @@ A technically serious integrator can obtain **testable external claims, genuine 
 | Morphic Vision and Morphic AI scientific qualifications | **YES**, scoped sanitized statements | [Integrated evidence](INTEGRATED_EVIDENCE_MATRIX.md) |
 | Morphic Navigation | **YES**, scoped digital PoC evidence summary; no firmware or raw private logs | [Product evidence](MORPHIC_NAVIGATION_EVIDENCE.md) |
 | Guardian Veil local digital cooperation | **YES**, scoped sanitized statements | [Integrated evidence](INTEGRATED_EVIDENCE_MATRIX.md) |
+| StasysOS offline replay interface | **YES**, scoped host profile with implemented JSON and result contract | [Qualified offline replay profile](STASYSOS_OFFLINE_REPLAY_INTERFACE.md) |
 | Self-service live black-box lab | **NO**, protocol only | [Proposed evaluation](BLACKBOX_EVALUATION_PROTOCOL.md) |
 | Integrated one/two-board resource scorecard | **NOT MEASURED** | [Evaluation protocol metrics](BLACKBOX_EVALUATION_PROTOCOL.md#6-comparative-scorecard) |
 

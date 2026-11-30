@@ -9,11 +9,11 @@ The STASYS portfolio contains different technology lines and qualified experimen
 |:--|:--|:--|:--|
 | **TMC** | Assigned objective, permitted means, typed admitted context and independently verified execution feedback | Meaningful bounded mission intent; hold/refusal; completion marker and decision trace in the qualified fixture | Source-owned typed research interfaces; physical bench decision trace. Legacy advisory API is a distinct historical implementation |
 | **DRC / SRC** | Incoming command/telemetry stream and qualified channel context | Physically observed forwarding/denial, recovery/reconnection state | Actual UART/MAVLink v2 bench capture and separate decision observations |
-| **Morphic Vision** | Local synthetic observation descriptors and observation quality | Deterministic local descriptor/degradation response | Synthetic research representations; sensor-facing interface requires separate qualification |
+| **Morphic Vision** | Fixed 8×8 synthetic field of 64 categorical local descriptors, input fingerprint and synthetic-source indicator | Descriptor category, dominant role, six dimensionless counters, output fingerprint and metadata-only flags | Implemented typed research interface; 64 host cases and 12 locked hardware-parity cases |
 | **Morphic Navigation** | Initial relative destination relation; sufficient admitted local observations and own-action effects | Bounded continuation/refusal; independently assessed arrival | Digital fixtures, embedded development line |
 | **Morphic AI** | Admitted observation and actual previous lawful interaction | Bounded externally observable behavior causally affected by acquired experience | Source-owned research fixtures and matched-observation controls |
 | **Guardian Veil** | Admitted local observations and bounded expressions of participants | Observable local behavior and independently assessed cooperative consequence | Scoped digital models and evidence traces |
-| **StasysOS** | Ordered recorded events and replay configuration | Reproduced trace and comparison/divergence result | Source-owned deterministic trace/replay tooling |
+| **StasysOS** | Versioned offline JSON simulation log; matching initial state, policy and event reconstruction for actual library replay | Typed boolean success, counts and optional first mismatch | [Qualified host-only offline replay profile](STASYSOS_OFFLINE_REPLAY_INTERFACE.md), 20/20 conformance tests on main |
 
 Evidence: [mission conduct](MISSION_CONDUCT_EVIDENCE.md) · [embedded timing](TIMING_EVIDENCE.md) · [integrated evidence](INTEGRATED_EVIDENCE_MATRIX.md) · [navigation evidence](MORPHIC_NAVIGATION_EVIDENCE.md) · [related evidence](RELATED_EVIDENCE_SCOPE.md).
 
@@ -136,6 +136,8 @@ The complete JSON Lines file supplies the envelope and an independent observatio
 These are strict **review fields**, not proprietary native field names. References to protected raw records remain opaque by design. For example, the DRC review records physical observation of a captured message, rather than providing a command frame, and the navigation review records the status of a digital fixture rather than a movement payload.
 
 ## 4. Interface maturity and acceptance
+
+The StasysOS native offline file/result format is now specified separately in [the qualified replay interface](STASYSOS_OFFLINE_REPLAY_INTERFACE.md). Its actual fields and tests must not be confused with the generic evidence-exchange examples above.
 
 The [product interface qualification register](PRODUCT_INTERFACE_QUALIFICATION.md) maps ten acceptance requirements to each technology, distinguishes documented evidence from open build-specific requirements, and defines the commercial gate.
 

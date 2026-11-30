@@ -34,7 +34,7 @@ The public evidence below is an **external-function summary**: no source code, i
 
 ## Forensic replay
 
-**Evidence:** separate deterministic replay and trace-parity tooling exists in StasysOS and source-owned research lines. **Not yet demonstrated:** complete cross-module post-flight decision-cause reconstruction on the integrator's platform; same trace hash alone is not a human causal explanation.
+**Evidence:** the [StasysOS offline replay interface](STASYSOS_OFFLINE_REPLAY_INTERFACE.md) documents the implemented JSON and return type; 20/20 interface tests passed on main, with 158/158 TypeScript regression tests. Separate trace-parity tooling also exists in source-owned research lines. **Not yet demonstrated:** complete cross-module post-flight decision-cause reconstruction on the integrator's platform; same trace hash alone is not a human causal explanation.
 
 ## DRC Last Known Good (LKG)
 

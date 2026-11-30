@@ -26,13 +26,13 @@ Status vocabulary: **D** = documented in a scoped implementation/evidence record
 |:--|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | TMC | P | P | P | P | O | P | P | P | D | O |
 | DRC / SRC | P | P | P | D | P | P | P | P | D | O |
-| Morphic Vision | P | P | P | P | O | O | P | O | P | O |
+| Morphic Vision | P | P | P | P | P | P | P | P | P | O |
 | Morphic Navigation | P | P | P | P | P | O | P | O | P | O |
 | Morphic AI | P | P | P | P | O | O | P | O | P | O |
 | Guardian Veil | P | P | P | P | O | O | P | O | P | O |
-| StasysOS | P | D | P | D | P | O | P | P | D | O |
+| StasysOS | P | D | P | D | P | O | P | P | D | P |
 
-This is a review of accessible source-owned records and public evidence, not a new qualification run. It does not negate prior component experiments or prohibit a separately scoped evaluation of their demonstrated functions. **Production interface qualification remains open for every portfolio line.** No production ICD is released by this register.
+This register records accessible source-owned records and public evidence. The selected StasysOS offline profile has since passed implementation-level conformance and post-merge CI; it is recorded separately below. The portfolio-wide table does not imply broader deployment acceptance. It does not negate prior component experiments or prohibit a separately scoped evaluation of their demonstrated functions. **Production interface qualification remains open for every portfolio line.** No production ICD is released by this register.
 
 ### TMC — mission conduct
 
@@ -51,8 +51,8 @@ This is a review of accessible source-owned records and public evidence, not a n
 ### Morphic Vision — local observation processing
 
 - **Existing basis:** deterministic synthetic local observation/descriptor experiments. The public qualification is for supplied synthetic observations, not a physical camera pipeline.
-- **Known resource evidence:** no qualified camera-to-output resource or sensor-facing timing budget is established in the public product record.
-- **First qualification decision:** choose a source-owned observation fixture and bounded result contract. Identify the producer of each descriptor and test its declared types, invalid-data behavior and reproducible output independently.
+- **Known resource evidence:** 64/64 host synthetic cases; host/STM32H723 parity across 12 locked synthetic cases; maximum observed descriptor computation 10,036 cycles at 400 MHz in that profile. Stack usage was not measured. The sensor-facing processing budget remains a separate qualification.
+- **Next qualification decision:** reuse the existing fixed 64-cell typed synthetic input and metadata output. Qualify an explicit external admission/encoding boundary, including malformed inputs and provenance. The source-owned integration-test files are distinct from the ordinary library-only CI check; a fresh run must be recorded before promoting the new interface profile.
 - [Research evidence](INTEGRATED_EVIDENCE_MATRIX.md#morphic-vision--synthetic-perception-research).
 
 ### Morphic Navigation — digital relative-goal research
@@ -78,10 +78,16 @@ This is a review of accessible source-owned records and public evidence, not a n
 
 ### StasysOS — forensic replay
 
-- **Existing basis:** source-owned trace-format specification and implemented simulation-log replay interface; an externally observable replay result has a boolean success, integer record counts and optional first-discrepancy details. Actual replay requires the corresponding original event reconstruction, initial state and policy/build; comparing two logs alone is not re-execution.
-- **Known resource evidence:** documented host/WASM and embedded compilation evidence is target-specific; compilation does not establish physical-board timing. No end-to-end platform recorder or hardware cadence is inferred.
-- **First qualification decision:** reconcile the documented text trace and implemented simulation-log representations against the selected disclosure baseline; validate actual replay and a deliberate divergence on that exact build. Then release the approved replay I/O contract at the applicable access level.
-- [Replay scope](RELATED_EVIDENCE_SCOPE.md#forensic-replay).
+- **Qualified scope:** `simulation-log/1`, host-only offline replay. The actual input JSON fields, types and return result are documented in the [offline replay interface](STASYSOS_OFFLINE_REPLAY_INTERFACE.md).
+- **Verified implementation:** 20/20 new interface tests and 158/158 total TypeScript tests on both the reviewed change and merged main. Actual simulator output and deliberate divergence checks are part of the test suite. Main CI 46425791360 completed successfully.
+- **Scope of closure:** record admission and the existing replay-result contract in the selected Node.js host profile. No field-recorder, real-time target or independent customer-platform acceptance is claimed.
+- **Remaining acceptance:** exact customer evaluation configuration, provenance custody, measured CPU/RAM and any requested platform-specific interface.
+
+| Scoped profile | I01 | I02 | I03 | I04 | I05 | I06 | I07 | I08 | I09 | I10 |
+|:--|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| StasysOS offline simulation-log/1 | D | D | D | D | D | N/A | D | P | D | D |
+
+I06 is N/A for a file-based profile with no real-time exchange requirement. I08 remains partial because runtime/resource measurements for a customer target are not established. I10 records implementation-level CI conformance, not an external laboratory replication or customer acceptance.
 
 ## Commercial acceptance boundary
 

@@ -42,7 +42,7 @@ A separate embedded boundary for command validation, controlled forwarding and r
 ### Morphic Vision
 **Local perception**
 
-A perception research line focused on processing local observations and responding to their changing quality. Digital experiments established deterministic behavior under synthetic observation changes.
+Deterministic processing of bounded synthetic spatial descriptors, with 64/64 host cases and matching host/STM32H723 results across 12 locked cases. A concrete embedded research foundation for future sensor-facing qualification.
 
 [Perception evidence](docs/INTEGRATED_EVIDENCE_MATRIX.md#morphic-vision--synthetic-perception-research)
 
@@ -82,7 +82,7 @@ A research line for cooperation between locally autonomous participants. Control
 </tr>
 </table>
 
-**Supporting infrastructure — StasysOS:** deterministic runtime, trace integrity and offline replay. [Research scope](docs/RELATED_EVIDENCE_SCOPE.md#forensic-replay).
+**Supporting infrastructure — StasysOS:** deterministic runtime, trace integrity and offline replay. [Qualified offline replay interface — actual JSON and results](docs/STASYSOS_OFFLINE_REPLAY_INTERFACE.md).
 
 ## Evidence at a glance
 

@@ -43,6 +43,7 @@ The internal hardware corpus includes original raw UART captures, machine summar
 
 ### Morphic Vision — synthetic perception research
 
+- A separately documented fixed 8×8 synthetic descriptor layer passed 64/64 host cases; host and STM32H723 results matched across 12 locked cases. Maximum observed computation was 10,036 cycles at 400 MHz in that profile, with stack usage unavailable. This is a bounded metadata-derivation result, not camera-pipeline evidence.
 - Local-only observation admission, response to occlusion/degradation and deterministic trace differences were tested in a bounded simulated environment.
 - The tests were **not** end-to-end real-camera recognition/tracking, physical optical performance or independent proof of external camera-software displacement.
 
