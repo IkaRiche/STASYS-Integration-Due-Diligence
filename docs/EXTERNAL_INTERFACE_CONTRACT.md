@@ -91,6 +91,6 @@ This is an **auditable evidence-envelope proposal**, not a normative live messag
 
 ## 7. Existing evidence vs proposed integration
 
-Specific native mission-conduct experiments and command-gate hardware tests exist. [Morphic Navigation](MORPHIC_NAVIGATION_EVIDENCE.md) separately establishes a scoped digital relative-goal navigation PoC without GNSS input. Its prospective observation and proposal boundary is not a released interface. Full-stack multi-function live integration, real-sensor perception replacement, physical GNSS-free end-to-end navigation and deployed cross-module flight forensic reconstruction remain **distinct qualification targets**.
+Specific native mission-conduct experiments and command-gate hardware tests exist. [Morphic Navigation / MREF-MCU](MORPHIC_NAVIGATION_EVIDENCE.md) has separate bounded digital navigation and physical F411 laboratory evidence. Its prospective observation and proposal boundary is not a released interface. Full-stack multi-function live integration, real-sensor perception replacement, physical GNSS-free end-to-end navigation and deployed cross-module flight forensic reconstruction remain **distinct qualification targets**.
 
 [Mathematical principles](COMPUTATIONAL_PRINCIPLES.md) · [Evidence](INTEGRATED_EVIDENCE_MATRIX.md) · [Black-box assessment](BLACKBOX_EVALUATION_PROTOCOL.md).

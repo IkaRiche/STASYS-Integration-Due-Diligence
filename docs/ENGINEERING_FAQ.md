@@ -12,7 +12,7 @@
 
 **What happens when GNSS or operator communications fail?** A lost channel does not itself establish whether continuation is possible. The system may be evaluated against the context still valid, but only an independently safe and authorized continuation can proceed. No missing localization information is invented.
 
-**Is GNSS-free navigation already demonstrated?** [Morphic Navigation](MORPHIC_NAVIGATION_EVIDENCE.md) has scoped digital evidence for reaching an initially specified relative destination without GNSS or absolute world coordinates in the native decision path. This requires sufficient admitted local observations and initial direction and magnitude. STM32 porting R&D is in progress; no real-platform navigation, minimum sensor set or target timing/resource claim is established.
+**Is GNSS-free navigation already demonstrated?** [Morphic Navigation / MREF-MCU](MORPHIC_NAVIGATION_EVIDENCE.md) has original bounded digital 3D evidence and subsequent physical F411 laboratory evidence, including an integrated 19,655-byte image and separate closed-loop HIL results. Sufficient valid local observations remain necessary. The full embedded 3D functional union, minimum sensor set and physical platform navigation are distinct qualification questions.
 
 **Does the demonstrator establish 25 minutes of completed flight?** No. The existing scenario viewer represents requirements, and the separate laboratory studies have narrower experimental scopes.
 

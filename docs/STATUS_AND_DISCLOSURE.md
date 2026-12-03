@@ -12,7 +12,7 @@ This distinction is necessary for reliable procurement decisions. It does not au
 
 For the numerical scope of the public evidence, see [mission conduct](MISSION_CONDUCT_EVIDENCE.md) and [timing](TIMING_EVIDENCE.md). [Related evidence tracks](RELATED_EVIDENCE_SCOPE.md) are assessed separately. Historical offline replays are not current TMC-run missions; a local compute measurement is not a platform latency measurement.
 
-**Morphic Navigation:** [scoped digital PoC](MORPHIC_NAVIGATION_EVIDENCE.md) for relative-goal navigation without GNSS input under declared conditions. STM32 porting R&D in progress. No complete sensor, real environment, MCU or platform qualification; no claim of a released navigation product.
+**Morphic Navigation / MREF-MCU:** [digital foundation and physical STM32F411 laboratory evidence](MORPHIC_NAVIGATION_EVIDENCE.md). Dedicated embedded generation demonstrated, including measured compact build and bounded HIL results. Complete embedded 3D functional union, sensor and physical platform qualification remain separate; no claim of a released navigation product.
 
 ## Product interface qualification
 

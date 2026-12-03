@@ -17,7 +17,7 @@ A technically serious integrator can obtain **testable external claims, genuine 
 | Embedded TMC recomputation measurement | **YES**, public summary | [Timing](TIMING_EVIDENCE.md) |
 | DRC hardware result matrix | **YES**, sanitized overview | [Integrated evidence](INTEGRATED_EVIDENCE_MATRIX.md#drc--physical-command-path-assurance) |
 | Morphic Vision and Morphic AI scientific qualifications | **YES**, scoped sanitized statements | [Integrated evidence](INTEGRATED_EVIDENCE_MATRIX.md) |
-| Morphic Navigation | **YES**, scoped digital PoC evidence summary; no firmware or raw private logs | [Product evidence](MORPHIC_NAVIGATION_EVIDENCE.md) |
+| Morphic Navigation / MREF-MCU | **YES**, scoped digital and physical MCU laboratory evidence summary; no firmware or raw private logs | [Product evidence](MORPHIC_NAVIGATION_EVIDENCE.md) |
 | Guardian Veil local digital cooperation | **YES**, scoped sanitized statements | [Integrated evidence](INTEGRATED_EVIDENCE_MATRIX.md) |
 | StasysOS offline replay interface | **YES**, scoped host profile with implemented JSON and result contract | [Qualified offline replay profile](STASYSOS_OFFLINE_REPLAY_INTERFACE.md) |
 | Fresh scoped offline verification summary | **YES**, sanitized test counts, source revision identifiers and outstanding findings; source links may require authorization | [Dated register](PRODUCT_INTERFACE_QUALIFICATION.md#offline-interface-verification--30-november-2026) · [Second cycle](PRODUCT_INTERFACE_QUALIFICATION.md#second-cycle-offline-verification--30-november-2026) · [Third-cycle results](PRODUCT_INTERFACE_QUALIFICATION.md#third-cycle-offline-verification--30-november-2026) · [Fourth-cycle results](PRODUCT_INTERFACE_QUALIFICATION.md#fourth-cycle-offline-verification--30-november-2026) |
