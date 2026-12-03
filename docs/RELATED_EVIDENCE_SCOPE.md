@@ -28,7 +28,7 @@ The [30 November offline verification register](PRODUCT_INTERFACE_QUALIFICATION.
 
 **Evidence:** scoped digital planar and 3D relative-goal arrival, restricted single-sphere comparison, bounded observation and missing-channel qualification controls. The initially supplied relative displacement includes magnitude and direction. Continued qualified observations are necessary; absolute world pose and destination remain with the independent laboratory observer.
 
-**Not yet demonstrated:** arbitrary sensor degradation, minimum equipment, full native spatial interface, environment-specific physical navigation, integrated STASYS mission or STM32 target performance. Embedded transfer R&D is in progress. See the [product evidence record](MORPHIC_NAVIGATION_EVIDENCE.md).
+**Embedded generation:** MREF-MCU has physical STM32F411 laboratory evidence, including a 19,655-byte integrated experimental image and separate closed-loop HIL evaluation. The original digital 3D results and embedded qualification are distinct. Minimum equipment, the full embedded functional union, environment-specific physical navigation and integrated STASYS mission remain separate qualification questions. See the [product evidence record](MORPHIC_NAVIGATION_EVIDENCE.md).
 
 ## DRC — embedded authority and continuity
 

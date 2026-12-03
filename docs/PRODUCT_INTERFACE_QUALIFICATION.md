@@ -55,10 +55,10 @@ This register records accessible source-owned records and public evidence. Selec
 - **Next qualification decision:** reuse the existing fixed 64-cell typed synthetic input and metadata output. Qualify an explicit external admission/encoding boundary, including malformed inputs and provenance. The source-owned integration-test files are distinct from the ordinary library-only CI check; a fresh run must be recorded before promoting the new interface profile.
 - [Research evidence](INTEGRATED_EVIDENCE_MATRIX.md#morphic-vision--synthetic-perception-research).
 
-### Morphic Navigation — digital relative-goal research
+### Morphic Navigation / MREF-MCU — relative-goal research and embedded prototype
 
 - **Existing basis:** bounded digital evidence, separately controlled observations, and independent arrival assessment. The source-owned research distinguishes information available to the computation from evaluator-only world truth.
-- **Known resource evidence:** MCU porting research is in progress; sensor minimum, target resource budget and end-to-end timing remain open.
+- **Known resource evidence (3 December 2026 update):** 19,655 loaded bytes and 4,608 bytes observed stack watermark on a physical STM32F411 in the integrated laboratory profile; 1,496 recorded exchanges with no observed 5 ms deadline misses. This updates the earlier porting status without promoting the production ICD or the historical offline verification statuses.
 - **First qualification decision:** freeze a qualified civilian digital evaluation profile and its independently measured result. Establish the actual admitted information contract against the selected implementation, preserve separation from evaluator-only data, and record qualification limits.
 - [Product evidence](MORPHIC_NAVIGATION_EVIDENCE.md).
 

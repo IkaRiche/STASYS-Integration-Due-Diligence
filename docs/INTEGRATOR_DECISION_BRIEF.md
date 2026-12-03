@@ -38,7 +38,7 @@ This is a **canonical Morphic AI research objective**, not a claimed complete fo
 | TMC digital + target-lab results | Qualified bounded mission decisions and selected hardware recomputation | Not an entire GNSS-independent mission |
 | Morphic Vision | Synthetic local perception and degradation response | Not live camera software replacement |
 | Morphic AI | Scoped causal acquired-state digital behavior | Not general completed autonomy |
-| [Morphic Navigation](MORPHIC_NAVIGATION_EVIDENCE.md) | Bounded digital relative-goal navigation without GNSS input; 96/96 planar and 64/64 3D primary continuations; STM32 porting R&D in progress | Not qualified physical navigation, sensor minima or MCU deployment |
+| [Morphic Navigation / MREF-MCU](MORPHIC_NAVIGATION_EVIDENCE.md) | Original bounded planar/3D digital evidence; dedicated physical F411 prototype with 19,655-byte integrated image and separate closed-loop HIL results | Full 3D embedded functional union, sensor minima and physical platform integration remain separate qualification targets |
 | Guardian Veil | Scoped leaderless local causal digital cooperation and effect | Not real deployed multi-vehicle protection |
 | StasysOS / separate logs | Scoped deterministic replay and trace integrity work | Not complete real-mission causal forensic reconstruction |
 

@@ -50,9 +50,9 @@ Deterministic processing of bounded synthetic spatial descriptors, with 64/64 ho
 <td valign="top">
 
 ### Morphic Navigation
-**Relative-goal navigation**
+**MREF-MCU · compact autonomous 3D navigation core (development)**
 
-A civilian mobile-robotics development line for navigation when satellite positioning input is unavailable. Controlled digital proof of concept established; embedded porting research is in progress.
+Designed for civilian mobile robotics without satellite positioning input or a preloaded map. MREF-MCU is the dedicated embedded generation of Morphic Navigation: physical STM32F411 bench execution, an integrated experimental image of approximately **19.2 KiB**, and closed-loop hardware-in-the-loop (HIL) evidence. Earlier 3D digital research is retained separately from MCU qualification.
 
 [Product development & evidence](docs/MORPHIC_NAVIGATION_EVIDENCE.md)
 
@@ -91,6 +91,7 @@ A research line for cooperation between locally autonomous participants. Control
 | TMC | **≈12.5 µs** maximum observed for a defined embedded computation; identical decision traces in two cold runs | [Timing report](docs/TIMING_EVIDENCE.md) |
 | TMC | **1,501 sequential records** in one continuous digital session, with an independently observed model consequence | [Mission report](docs/MISSION_CONDUCT_EVIDENCE.md) |
 | DRC / SRC | **11/11** test-denied messages absent from physically captured output | [Hardware results](docs/INTEGRATED_EVIDENCE_MATRIX.md#drc--physical-command-path-assurance) |
+| Morphic Navigation / MREF-MCU | **19,655 bytes** loaded image; **1,496** recorded input/output exchanges in one integrated F411 benchmark session, with no observed 5 ms deadline misses | [Embedded navigation evidence](docs/MORPHIC_NAVIGATION_EVIDENCE.md) |
 | Morphic AI | Prior acquired experience causally affects subsequent behavior in controlled matched-observation experiments | [Research results](docs/INTEGRATED_EVIDENCE_MATRIX.md#morphic-ai--causally-operative-acquired-experience) |
 
 Each observation belongs to its stated experimental configuration. The timing refers to local computation; the 1,501 records belong to one digital session. Detailed denominators, controls and qualification scope are maintained in the [evidence matrix](docs/INTEGRATED_EVIDENCE_MATRIX.md).
@@ -141,4 +142,4 @@ The proposed responsibility model preserves the existing controller's physical e
 **Development status:** the portfolio includes hardware-tested mechanisms and digital research/proof-of-concept lines. Each retains its individual qualification scope; combined deployment, platform acceptance and applicable certification require separate validation.
 
 <p align="center"><strong>STASYS · PROPRIETARY COMPUTATION · MEASURABLE EVIDENCE</strong></p>
-<sub>Public technology portfolio and integration due diligence · 29 November 2026</sub>
+<sub>Public technology portfolio and integration due diligence · Morphic Navigation update: 3 December 2026</sub>
