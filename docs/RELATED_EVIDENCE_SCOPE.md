@@ -8,9 +8,7 @@ The [30 November offline verification register](PRODUCT_INTERFACE_QUALIFICATION.
 
 ## LMA — mathematical formalization (separate evidence track)
 
-LMA is the mathematical research foundation for parts of the STASYS portfolio. Its owner-maintained private archive now has a consolidated Lean 4.14.0 verification record: 2,102 checked theorem declarations across the audited archive, including 267 declarations added in the latest consolidated stages. A separate 170-declaration supporting snapshot is excluded because it has no consolidated theorem-specific audit.
-
-This is evidence about mathematical definitions, source-bound models and candidate contracts. It is not evidence of deployed runtime behavior, hardware performance, product readiness, safety certification or end-to-end integration. The latest hierarchy results remain candidate mathematics; a general native multi-level composition operator is not established.
+The owner reports a successful local Lean 4.14.0 kernel audit covering 2,102 theorem declarations as of 6 December 2026. Only audited declarations are counted. The result is mathematical verification evidence, not proof of deployed runtime behavior, hardware performance, product readiness, safety certification or end-to-end integration.
 
 See the [LMA Lean verification summary](LMA_LEAN_VERIFICATION.md). The full proof and source archive remains private and owner-controlled.
 

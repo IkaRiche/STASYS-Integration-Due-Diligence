@@ -22,7 +22,7 @@ The [dated offline verification register](PRODUCT_INTERFACE_QUALIFICATION.md#off
 
 ## LMA mathematical verification
 
-The owner-controlled LMA research archive has passed a consolidated local Lean 4.14.0 kernel audit covering 2,102 theorem declarations. The latest five audited stages add 267 declarations; the separate Stage 033 supporting snapshot is explicitly excluded from the checked total because it lacks a consolidated theorem-specific audit. The public [LMA Lean verification summary](LMA_LEAN_VERIFICATION.md) records the method and claim ceiling.
+The owner-controlled LMA research archive has passed a local Lean 4.14.0 kernel audit covering 2,102 theorem declarations as of 6 December 2026. Only audited declarations are counted. The public [LMA Lean verification summary](LMA_LEAN_VERIFICATION.md) records the aggregate result and its limitations.
 
 This result is mathematical proof-checking evidence only. It does not qualify a STASYS executable, integrated runtime, hardware configuration, field behavior, safety case or product release. It does not establish global scientific novelty or change prior scoped scientific standing.
 

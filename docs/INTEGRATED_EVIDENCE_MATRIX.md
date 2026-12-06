@@ -83,7 +83,8 @@ TMC metadata tests, DRC archive diagnostics, Morphic Vision synthetic type check
 | Morphic AI native causal evidence | This matrix; scoped input/outcome comparison to be curated | Source-owned experiments and material-causality evidence retained privately |
 | Morphic Navigation / MREF-MCU | [Product evidence record](MORPHIC_NAVIGATION_EVIDENCE.md) | Original digital tests and subsequent physical MCU laboratory results retained privately; no public source or runtime release |
 | Guardian Veil digital cooperation | This matrix; controlled digital causal playback to be curated | Frozen digital evidence and exact controls retained privately |
-| LMA mathematical formalization | [LMA Lean verification summary](LMA_LEAN_VERIFICATION.md) | Separate mathematical evidence track; not a runtime or product qualification |\n| End-to-end buyer baseline | [Black-box evaluation protocol](BLACKBOX_EVALUATION_PROTOCOL.md) | **Not executed** on the partner platform |
+| LMA mathematical formalization | [LMA Lean verification summary](LMA_LEAN_VERIFICATION.md) | Separate mathematical evidence track; not a runtime or product qualification |
+| End-to-end buyer baseline | [Black-box evaluation protocol](BLACKBOX_EVALUATION_PROTOCOL.md) | **Not executed** on the partner platform |
 
 ## 4. What the buyer can independently inspect
 

@@ -27,7 +27,7 @@ A technically serious integrator can obtain **testable external claims, genuine 
 
 For any source URL to an owner-operated laboratory, availability and content are not guaranteed by this package. **Never equate a browser animation with a fresh native computation.**
 
-The LMA note reports a local Lean 4.14.0 kernel audit and exact archive revision. It does not publish source code, proof objects, internal research data or implementation details, and it is not a product qualification. The underlying archive remains owner-controlled; this summary grants no access or license.
+The LMA note reports only aggregate results of an owner-controlled Lean kernel audit. Source code, proof objects, theorem statements, technical research details and private provenance remain undisclosed. The summary grants no access or license and is not a product qualification.
 
 ## Public vs controlled vs restricted
 
