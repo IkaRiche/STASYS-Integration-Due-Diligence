@@ -11,6 +11,16 @@ STASYS develops proprietary computing technologies for dependable civilian autom
 
 The commercial proposition is technology that can be evaluated against a customer's actual requirements, with clear experimental evidence and a defined integration path. Customers can explore individual technology lines or assess a combined system configuration.
 
+## Mathematical foundation — LMA verified in Lean
+
+**2,102 theorem declarations checked by the Lean 4.14.0 kernel · 39 separately rebuilt audit groups · 1,464 SHA256 manifest entries verified.**
+
+As of 6 December 2026, the owner-operated formal verification programme for Lomidze Morphological Algebra (LMA) has passed its clean kernel audit. Of the audited declarations, 435 have no axiom dependencies; the remaining 1,667 depend only on permitted standard Lean axioms. No custom axiom or `sorryAx` dependency was found.
+
+This is mathematical verification evidence, separate from experimental product qualification. The theory remains under development; the result is not an independent scientific review or a certification of the entire STASYS portfolio.
+
+[**Full verification scorecard, methodology and proposed independent review**](docs/LMA_LEAN_VERIFICATION.md) — aggregate evidence only; proprietary mathematics, proofs, source code and internal architecture remain confidential.
+
 ## Technology portfolio
 
 <table>
