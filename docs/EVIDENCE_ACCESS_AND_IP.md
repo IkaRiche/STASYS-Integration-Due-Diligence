@@ -29,6 +29,8 @@ For any source URL to an owner-operated laboratory, availability and content are
 
 The LMA note reports only aggregate results of an owner-controlled Lean kernel audit. Source code, proof objects, theorem statements, technical research details and private provenance remain undisclosed. The summary grants no access or license and is not a product qualification.
 
+The [LMA verification report](LMA_LEAN_VERIFICATION.md#proposed-independent-assessment-subject-to-approval) also describes a proposed controlled mathematical review. It separates aggregate proof-checking evidence from independent assessment of mathematical substance. Any access to proprietary statements or proof material requires specific written approval; no such access is authorized by the public package.
+
 ## Public vs controlled vs restricted
 
 | Disclosure level | May be shared | Excluded |
