@@ -1,5 +1,5 @@
 # STASYS — Integrated Evidence Matrix for Technical Evaluation
-**External engineering summary · Updated 30 November 2026 · Evidence-backed claims vs product objectives**
+**External engineering summary · Updated 6 December 2026 · Evidence-backed claims vs product objectives**
 
 > **The STASYS portfolio comprises distinct technology lines.** Combined integration is a separate system-level evaluation. Results from separate research lines cannot be added together to imply a verified fully integrated product. This matrix is intentionally limited to **observable external behavior** and sanitized custody identifiers. Detailed test vectors, algorithms, firmware and raw private records remain under owner control.
 
@@ -83,7 +83,7 @@ TMC metadata tests, DRC archive diagnostics, Morphic Vision synthetic type check
 | Morphic AI native causal evidence | This matrix; scoped input/outcome comparison to be curated | Source-owned experiments and material-causality evidence retained privately |
 | Morphic Navigation / MREF-MCU | [Product evidence record](MORPHIC_NAVIGATION_EVIDENCE.md) | Original digital tests and subsequent physical MCU laboratory results retained privately; no public source or runtime release |
 | Guardian Veil digital cooperation | This matrix; controlled digital causal playback to be curated | Frozen digital evidence and exact controls retained privately |
-| End-to-end buyer baseline | [Black-box evaluation protocol](BLACKBOX_EVALUATION_PROTOCOL.md) | **Not executed** on the partner platform |
+| LMA mathematical formalization | [LMA Lean verification summary](LMA_LEAN_VERIFICATION.md) | Separate mathematical evidence track; not a runtime or product qualification |\n| End-to-end buyer baseline | [Black-box evaluation protocol](BLACKBOX_EVALUATION_PROTOCOL.md) | **Not executed** on the partner platform |
 
 ## 4. What the buyer can independently inspect
 

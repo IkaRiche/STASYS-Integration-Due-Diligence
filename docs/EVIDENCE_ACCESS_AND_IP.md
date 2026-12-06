@@ -12,6 +12,7 @@ A technically serious integrator can obtain **testable external claims, genuine 
 | Artifact | Available today? | Reviewer link |
 |:--|:--|:--|
 | Non-implementation mathematical model | **YES** (research-level abstraction) | [Computational principles](COMPUTATIONAL_PRINCIPLES.md) |
+| LMA Lean verification | **YES**, sanitized status summary only; full proof archive remains private | [LMA verification summary](LMA_LEAN_VERIFICATION.md) |
 | Typed external information contract | **PROPOSED**, no released ABI | [External interface contract](EXTERNAL_INTERFACE_CONTRACT.md) |
 | Scoped TMC digital traces and session denominator | **YES**, public summary | [Mission evidence](MISSION_CONDUCT_EVIDENCE.md) |
 | Embedded TMC recomputation measurement | **YES**, public summary | [Timing](TIMING_EVIDENCE.md) |
@@ -25,6 +26,8 @@ A technically serious integrator can obtain **testable external claims, genuine 
 | Integrated one/two-board resource scorecard | **NOT MEASURED** | [Evaluation protocol metrics](BLACKBOX_EVALUATION_PROTOCOL.md#6-comparative-scorecard) |
 
 For any source URL to an owner-operated laboratory, availability and content are not guaranteed by this package. **Never equate a browser animation with a fresh native computation.**
+
+The LMA note reports a local Lean 4.14.0 kernel audit and exact archive revision. It does not publish source code, proof objects, internal research data or implementation details, and it is not a product qualification. The underlying archive remains owner-controlled; this summary grants no access or license.
 
 ## Public vs controlled vs restricted
 

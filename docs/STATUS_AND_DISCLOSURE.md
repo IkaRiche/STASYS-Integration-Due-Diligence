@@ -20,6 +20,12 @@ The [G5-ICD acceptance register](PRODUCT_INTERFACE_QUALIFICATION.md) separates t
 
 The [dated offline verification register](PRODUCT_INTERFACE_QUALIFICATION.md#offline-interface-verification--30-november-2026) distinguishes fresh implementation checks, merged changes, open reviews and a retained negative report-binding result. G5-ICD remains OPEN; none of these evidence-only checks is a new operational or physical qualification. [Second-cycle standing](PRODUCT_INTERFACE_QUALIFICATION.md#second-cycle-offline-verification--30-november-2026) records the new merged changes, pending CI, historical provenance limits and distinct offline formats. [Third-cycle results](PRODUCT_INTERFACE_QUALIFICATION.md#third-cycle-offline-verification--30-november-2026) records additional qualified passive formats and their exact integration gates. [Fourth-cycle results](PRODUCT_INTERFACE_QUALIFICATION.md#fourth-cycle-offline-verification--30-november-2026) distinguishes closed source-bound offline profiles from pending integration and remaining production acceptance.
 
+## LMA mathematical verification
+
+The owner-controlled LMA research archive has passed a consolidated local Lean 4.14.0 kernel audit covering 2,102 theorem declarations. The latest five audited stages add 267 declarations; the separate Stage 033 supporting snapshot is explicitly excluded from the checked total because it lacks a consolidated theorem-specific audit. The public [LMA Lean verification summary](LMA_LEAN_VERIFICATION.md) records the method and claim ceiling.
+
+This result is mathematical proof-checking evidence only. It does not qualify a STASYS executable, integrated runtime, hardware configuration, field behavior, safety case or product release. It does not establish global scientific novelty or change prior scoped scientific standing.
+
 ## Proprietary boundary
 
 Internal computation topology, program structure, source code, algorithmic implementation, experimental datasets, detailed architectural composition and hardware pin-level integration remain outside this public package. Selected owner-operated demonstrations and external acceptance tests may be discussed independently of access to these materials.

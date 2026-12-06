@@ -4,7 +4,7 @@
 <p align="center"><strong>Надёжная автономность. Детерминированные вычисления. Проверяемые решения.</strong></p>
 <p align="center">Разработка продуктов · Экспериментальные доказательства · Инженерная экспертиза</p>
 
-<p align="center"><a href="README.md">English</a> · <a href="#портфель-технологий">Портфель технологий</a> · <a href="docs/COMPONENT_IO_FORMATS.md">Входы / выходы (EN)</a> · <a href="docs/INTEGRATOR_DECISION_BRIEF.md">Инженерный обзор (EN)</a> · <a href="docs/INTEGRATED_EVIDENCE_MATRIX.md">Доказательства (EN)</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="#портфель-технологий">Портфель технологий</a> · <a href="docs/COMPONENT_IO_FORMATS.md">Входы / выходы (EN)</a> · <a href="docs/INTEGRATOR_DECISION_BRIEF.md">Инженерный обзор (EN)</a> · <a href="docs/INTEGRATED_EVIDENCE_MATRIX.md">Доказательства (EN)</a> · <a href="docs/LMA_LEAN_VERIFICATION_RU.md">Проверка LMA в Lean</a></p>
 <p align="center"><a href="https://github.com/IkaRiche/STASYS-Integration-Due-Diligence/actions/workflows/validate.yml"><img src="https://github.com/IkaRiche/STASYS-Integration-Due-Diligence/actions/workflows/validate.yml/badge.svg" alt="Проверка целостности документации"></a></p>
 
 STASYS разрабатывает проприетарные вычислительные технологии для надёжной гражданской автоматизации и автономных систем. Портфель объединяет воспроизводимое принятие решений, независимые контуры безопасности, восприятие, адаптивные вычисления, навигацию и децентрализованное взаимодействие.
@@ -133,6 +133,7 @@ STASYS разрабатывает проприетарные вычислите�
 | Техническая применимость | [Инженерный обзор (EN)](docs/INTEGRATOR_DECISION_BRIEF.md) · [FAQ (EN)](docs/ENGINEERING_FAQ.md) |
 | Научная основа | [Вычислительные принципы (EN)](docs/COMPUTATIONAL_PRINCIPLES.md) |
 | Доказательства | [Матрица (EN)](docs/INTEGRATED_EVIDENCE_MATRIX.md) · [Смежные исследования (EN)](docs/RELATED_EVIDENCE_SCOPE.md) |
+| Математическая формализация | [Проверка LMA в Lean](docs/LMA_LEAN_VERIFICATION_RU.md) |
 | Независимая оценка | [Предлагаемый протокол контролируемой проверки (EN)](docs/BLACKBOX_EVALUATION_PROTOCOL.md) |
 | Разработка и приёмка | [Статус квалификации (EN)](docs/STATUS_AND_DISCLOSURE.md) |
 | Доступ к доказательствам и IP | [Политика доступа (EN)](docs/EVIDENCE_ACCESS_AND_IP.md) · [Права и ограничения (EN)](LEGAL.md) |
@@ -142,4 +143,4 @@ STASYS разрабатывает проприетарные вычислите�
 **Статус разработки:** портфель включает механизмы, испытанные на оборудовании, и направления на стадии цифровых исследований и подтверждения осуществимости. Каждое сохраняет собственную область квалификации; совместное внедрение, приёмка на платформе и применимая сертификация требуют отдельной проверки.
 
 <p align="center"><strong>STASYS · ПРОПРИЕТАРНЫЕ ВЫЧИСЛЕНИЯ · ИЗМЕРИМЫЕ ДОКАЗАТЕЛЬСТВА</strong></p>
-<sub>Публичный портфель технологий и инженерная экспертиза · обновление Morphic Navigation: 3 декабря 2026 г.</sub>
+<sub>Публичный портфель технологий и инженерная экспертиза · обновление Morphic Navigation: 3 декабря 2026 г. · проверка LMA в Lean: 6 декабря 2026 г.</sub>

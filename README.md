@@ -4,7 +4,7 @@
 <p align="center"><strong>Dependable autonomy. Deterministic computing. Verifiable decisions.</strong></p>
 <p align="center">Product development · Experimental evidence · Integration due diligence</p>
 
-<p align="center"><a href="README_RU.md">Русская версия</a> · <a href="#technology-portfolio">Technology portfolio</a> · <a href="docs/COMPONENT_IO_FORMATS.md">Inputs / outputs</a> · <a href="docs/INTEGRATOR_DECISION_BRIEF.md">Engineering brief</a> · <a href="docs/INTEGRATED_EVIDENCE_MATRIX.md">Evidence</a></p>
+<p align="center"><a href="README_RU.md">Русская версия</a> · <a href="#technology-portfolio">Technology portfolio</a> · <a href="docs/COMPONENT_IO_FORMATS.md">Inputs / outputs</a> · <a href="docs/INTEGRATOR_DECISION_BRIEF.md">Engineering brief</a> · <a href="docs/INTEGRATED_EVIDENCE_MATRIX.md">Evidence</a> · <a href="docs/LMA_LEAN_VERIFICATION.md">LMA Lean verification</a></p>
 <p align="center"><a href="https://github.com/IkaRiche/STASYS-Integration-Due-Diligence/actions/workflows/validate.yml"><img src="https://github.com/IkaRiche/STASYS-Integration-Due-Diligence/actions/workflows/validate.yml/badge.svg" alt="Documentation integrity workflow"></a></p>
 
 STASYS develops proprietary computing technologies for dependable civilian automation and autonomous systems. Its portfolio brings together reproducible decision-making, independent safety boundaries, perception, adaptive computation, navigation and decentralized cooperation.
@@ -133,6 +133,7 @@ The proposed responsibility model preserves the existing controller's physical e
 | Engineering fit | [Integrator decision brief](docs/INTEGRATOR_DECISION_BRIEF.md) · [Engineering FAQ](docs/ENGINEERING_FAQ.md) |
 | Scientific foundation | [Computational principles](docs/COMPUTATIONAL_PRINCIPLES.md) |
 | Evidence | [Evidence matrix](docs/INTEGRATED_EVIDENCE_MATRIX.md) · [Related research scope](docs/RELATED_EVIDENCE_SCOPE.md) |
+| Mathematical formalization | [LMA Lean verification](docs/LMA_LEAN_VERIFICATION.md) |
 | Independent assessment | [Proposed controlled evaluation protocol](docs/BLACKBOX_EVALUATION_PROTOCOL.md) |
 | Development and acceptance | [Qualification status](docs/STATUS_AND_DISCLOSURE.md) |
 | Evidence access and IP | [Access policy](docs/EVIDENCE_ACCESS_AND_IP.md) · [Rights and restrictions](LEGAL.md) |
@@ -142,4 +143,4 @@ The proposed responsibility model preserves the existing controller's physical e
 **Development status:** the portfolio includes hardware-tested mechanisms and digital research/proof-of-concept lines. Each retains its individual qualification scope; combined deployment, platform acceptance and applicable certification require separate validation.
 
 <p align="center"><strong>STASYS · PROPRIETARY COMPUTATION · MEASURABLE EVIDENCE</strong></p>
-<sub>Public technology portfolio and integration due diligence · Morphic Navigation update: 3 December 2026</sub>
+<sub>Public technology portfolio and integration due diligence · Morphic Navigation update: 3 December 2026 · LMA verification summary: 6 December 2026</sub>

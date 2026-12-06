@@ -6,6 +6,14 @@ The public evidence below is an **external-function summary**: no source code, i
 
 The [30 November offline verification register](PRODUCT_INTERFACE_QUALIFICATION.md#offline-interface-verification--30-november-2026) records new evidence-helper and custody checks across the portfolio. Those checks are separate from the scientific behavior and historical physical observations below; they do not upgrade field or production readiness. The [second-cycle follow-up](PRODUCT_INTERFACE_QUALIFICATION.md#second-cycle-offline-verification--30-november-2026) records additional historical format and stored-record reader checks, including explicit negative findings. [Third-cycle results](PRODUCT_INTERFACE_QUALIFICATION.md#third-cycle-offline-verification--30-november-2026) records additional qualified passive formats and their exact integration gates. [Fourth-cycle results](PRODUCT_INTERFACE_QUALIFICATION.md#fourth-cycle-offline-verification--30-november-2026) distinguishes closed source-bound offline profiles from pending integration and remaining production acceptance.
 
+## LMA — mathematical formalization (separate evidence track)
+
+LMA is the mathematical research foundation for parts of the STASYS portfolio. Its owner-maintained private archive now has a consolidated Lean 4.14.0 verification record: 2,102 checked theorem declarations across the audited archive, including 267 declarations added in the latest consolidated stages. A separate 170-declaration supporting snapshot is excluded because it has no consolidated theorem-specific audit.
+
+This is evidence about mathematical definitions, source-bound models and candidate contracts. It is not evidence of deployed runtime behavior, hardware performance, product readiness, safety certification or end-to-end integration. The latest hierarchy results remain candidate mathematics; a general native multi-level composition operator is not established.
+
+See the [LMA Lean verification summary](LMA_LEAN_VERIFICATION.md). The full proof and source archive remains private and owner-controlled.
+
 ## Guardian Veil — leaderless protective cooperation
 
 **Evidence:** a frozen, scoped digital line establishes locally produced causal cooperative behavior, measured benefit in its tested environment, held-out checks and resilience within a limited fault family. A separate bounded model-level experiment established a causal local functional cooperation loop in its exact fixture.
