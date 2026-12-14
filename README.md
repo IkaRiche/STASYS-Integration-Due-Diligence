@@ -13,13 +13,20 @@ The commercial proposition is technology that can be evaluated against a custome
 
 ## Mathematical foundation — LMA verified in Lean
 
-**2,102 theorem declarations checked by the Lean 4.14.0 kernel · 39 separately rebuilt audit groups · 1,464 SHA256 manifest entries verified.**
+**2,727 Lean declarations across Stages 001–048 · latest integration audit PASS · 3,156 total listed audited declarations including separately tracked research candidates.**
 
-As of 6 December 2026, the owner-operated formal verification programme for Lomidze Morphological Algebra (LMA) has passed its clean kernel audit. Of the audited declarations, 435 have no axiom dependencies; the remaining 1,667 depend only on permitted standard Lean axioms. No custom axiom or `sorryAx` dependency was found.
+As of 14 December 2026, the owner-operated formal verification programme for Lomidze Morphological Algebra (LMA) records 2,727 declarations in the frozen Stage 001–048 archive (2,614 exactly reused from the audited baseline and 113 freshly checked in Stages 045–048), with further separately tracked candidate declarations bringing the total listed audited count to 3,156. Checks run under Lean 4.14.0 with standard-axiom-only dependency auditing.
 
 This is mathematical verification evidence, separate from experimental product qualification. The theory remains under development; the result is not an independent scientific review or a certification of the entire STASYS portfolio.
 
 [**Full verification scorecard, methodology and proposed independent review**](docs/LMA_LEAN_VERIFICATION.md) — aggregate evidence only; proprietary mathematics, proofs, source code and internal architecture remain confidential.
+
+## Combined embedded stack — one chip, three components
+
+**TMC + MREF + DRC running together on a single STM32F411:** 195/195 diagnostic reactions and 1,062/1,062 navigation-mission reactions (bypass and return in a simulated world), **0 divergence** from the host reference across flash, debugger-reset and physical power-cycle runs. Combined state **3,372 bytes** (2.57% of SRAM), median reaction **1.253 ms**. Causal cut/sham checks confirm each component's role, and 103,802 foreign UART bytes produced no effect on the computation. DRC alone: 630/630 reactions across three runs and a 300,000/300,000-frame streaming soak with zero loss. Scoped TRL 4 laboratory HIL evidence; `exec_authority=0`.
+
+[**Embedded stack evidence — 14 December 2026**](docs/EMBEDDED_STACK_EVIDENCE_20261214.md)
+
 
 ## Technology portfolio
 
@@ -155,4 +162,4 @@ The proposed responsibility model preserves the existing controller's physical e
 **Development status:** the portfolio includes hardware-tested mechanisms and digital research/proof-of-concept lines. Each retains its individual qualification scope; combined deployment, platform acceptance and applicable certification require separate validation.
 
 <p align="center"><strong>STASYS · PROPRIETARY COMPUTATION · MEASURABLE EVIDENCE</strong></p>
-<sub>Public technology portfolio and integration due diligence · Morphic Navigation update: 3 December 2026 · LMA verification summary: 6 December 2026 · Embedded stack evidence: 14 December 2026</sub>
+<sub>Public technology portfolio and integration due diligence · Morphic Navigation update: 3 December 2026 · LMA verification summary: 14 December 2026 · Embedded stack evidence: 14 December 2026</sub>

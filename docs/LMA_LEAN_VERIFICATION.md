@@ -1,6 +1,6 @@
 # LMA — formal verification and technical due diligence
 
-**Owner-reported mathematical verification · 6 December 2026**
+**Owner-reported mathematical verification · updated 14 December 2026**
 
 Lomidze Morphological Algebra (LMA) is undergoing formal mathematical verification using Lean, a general-purpose proof assistant. This public report provides quantitative evidence of the scale and rigor of the internal verification programme without disclosing proprietary mathematical content.
 
@@ -10,8 +10,9 @@ Lomidze Morphological Algebra (LMA) is undergoing formal mathematical verificati
 |:--|:--|
 | Proof assistant | Lean 4.14.0 |
 | Clean kernel verification | PASS |
-| Checked theorem declarations | 2,102 |
-| Distinct fully qualified theorem names in the audit records | 2,102 |
+| Checked declarations, frozen Stages 001–048 | 2,727 |
+| Total listed audited declarations incl. separately tracked candidates | 3,156 |
+| Latest integration audit (Stages 045–048 freshly checked) | 113 PASS |
 | Separately rebuilt audit groups | 39 |
 | SHA256 manifest entries checked | 1,464 |
 | Theorem declarations with no axiom dependencies | 435 |
@@ -22,9 +23,9 @@ Lomidze Morphological Algebra (LMA) is undergoing formal mathematical verificati
 
 These are results of the completed owner-operated audit. Only audited declarations are counted. The total includes supporting results and historical verification work; distinct names do not imply independent mathematical discoveries or distinct fundamental laws. There is no claim of complete coverage of the theory.
 
-## Axiom dependency profile
+## Axiom dependency profile (6 December 2026 snapshot, 2,102 declarations)
 
-The full archived audit records were parsed again on 6 December 2026 to obtain the following mutually exclusive counts. These standard Lean axioms are logical foundations of the proof assistant, not additional proprietary postulates introduced to bypass proof obligations.
+The archived audit records for that snapshot were parsed on 6 December 2026 to obtain the following mutually exclusive counts. These standard Lean axioms are logical foundations of the proof assistant, not additional proprietary postulates introduced to bypass proof obligations.
 
 | Exact dependency set | Checked declarations |
 |:--|--:|
