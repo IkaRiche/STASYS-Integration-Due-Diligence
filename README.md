@@ -4,7 +4,7 @@
 <p align="center"><strong>Dependable autonomy. Deterministic computing. Verifiable decisions.</strong></p>
 <p align="center">Product development · Experimental evidence · Integration due diligence</p>
 
-<p align="center"><a href="README_RU.md">Русская версия</a> · <a href="#technology-portfolio">Technology portfolio</a> · <a href="docs/COMPONENT_IO_FORMATS.md">Inputs / outputs</a> · <a href="docs/INTEGRATOR_DECISION_BRIEF.md">Engineering brief</a> · <a href="docs/INTEGRATED_EVIDENCE_MATRIX.md">Evidence</a> · <a href="docs/LMA_LEAN_VERIFICATION.md">LMA Lean verification</a></p>
+<p align="center"><a href="README_RU.md">Русская версия</a> · <a href="#technology-portfolio">Technology portfolio</a> · <a href="docs/COMPONENT_IO_FORMATS.md">Inputs / outputs</a> · <a href="docs/INTEGRATOR_DECISION_BRIEF.md">Engineering brief</a> · <a href="docs/INTEGRATED_EVIDENCE_MATRIX.md">Evidence</a> · <a href="docs/LMA_LEAN_VERIFICATION.md">LMA Lean verification</a> · <a href="docs/EMBEDDED_STACK_EVIDENCE_20261214.md">Embedded stack evidence</a></p>
 <p align="center"><a href="https://github.com/IkaRiche/STASYS-Integration-Due-Diligence/actions/workflows/validate.yml"><img src="https://github.com/IkaRiche/STASYS-Integration-Due-Diligence/actions/workflows/validate.yml/badge.svg" alt="Documentation integrity workflow"></a></p>
 
 STASYS develops proprietary computing technologies for dependable civilian automation and autonomous systems. Its portfolio brings together reproducible decision-making, independent safety boundaries, perception, adaptive computation, navigation and decentralized cooperation.
@@ -102,6 +102,8 @@ A research line for cooperation between locally autonomous participants. Control
 | TMC | **1,501 sequential records** in one continuous digital session, with an independently observed model consequence | [Mission report](docs/MISSION_CONDUCT_EVIDENCE.md) |
 | DRC / SRC | **11/11** test-denied messages absent from physically captured output | [Hardware results](docs/INTEGRATED_EVIDENCE_MATRIX.md#drc--physical-command-path-assurance) |
 | Morphic Navigation / MREF-MCU | **19,655 bytes** loaded image; **1,496** recorded input/output exchanges in one integrated F411 benchmark session, with no observed 5 ms deadline misses | [Embedded navigation evidence](docs/MORPHIC_NAVIGATION_EVIDENCE.md) |
+| Combined embedded stack (TMC + MREF + DRC) | **195/195** diagnostic reactions and **1,062/1,062** navigation-mission reactions on one STM32F411, **0 divergence** from host across three runs; **3,372 bytes** of state | [Embedded stack evidence](docs/EMBEDDED_STACK_EVIDENCE_20261214.md) |
+| DRC / SRC | **630/630** reactions across flash, reset and physical power cycle; **300,000/300,000** frames in a 10-minute streaming soak with zero loss | [Embedded stack evidence](docs/EMBEDDED_STACK_EVIDENCE_20261214.md) |
 | Morphic AI | Prior acquired experience causally affects subsequent behavior in controlled matched-observation experiments | [Research results](docs/INTEGRATED_EVIDENCE_MATRIX.md#morphic-ai--causally-operative-acquired-experience) |
 
 Each observation belongs to its stated experimental configuration. The timing refers to local computation; the 1,501 records belong to one digital session. Detailed denominators, controls and qualification scope are maintained in the [evidence matrix](docs/INTEGRATED_EVIDENCE_MATRIX.md).
@@ -142,7 +144,7 @@ The proposed responsibility model preserves the existing controller's physical e
 |:--|:--|
 | Engineering fit | [Integrator decision brief](docs/INTEGRATOR_DECISION_BRIEF.md) · [Engineering FAQ](docs/ENGINEERING_FAQ.md) |
 | Scientific foundation | [Computational principles](docs/COMPUTATIONAL_PRINCIPLES.md) |
-| Evidence | [Evidence matrix](docs/INTEGRATED_EVIDENCE_MATRIX.md) · [Related research scope](docs/RELATED_EVIDENCE_SCOPE.md) |
+| Evidence | [Evidence matrix](docs/INTEGRATED_EVIDENCE_MATRIX.md) · [Embedded stack evidence — 14 December 2026](docs/EMBEDDED_STACK_EVIDENCE_20261214.md) · [Related research scope](docs/RELATED_EVIDENCE_SCOPE.md) |
 | Mathematical formalization | [LMA Lean verification](docs/LMA_LEAN_VERIFICATION.md) |
 | Independent assessment | [Proposed controlled evaluation protocol](docs/BLACKBOX_EVALUATION_PROTOCOL.md) |
 | Development and acceptance | [Qualification status](docs/STATUS_AND_DISCLOSURE.md) |
@@ -153,4 +155,4 @@ The proposed responsibility model preserves the existing controller's physical e
 **Development status:** the portfolio includes hardware-tested mechanisms and digital research/proof-of-concept lines. Each retains its individual qualification scope; combined deployment, platform acceptance and applicable certification require separate validation.
 
 <p align="center"><strong>STASYS · PROPRIETARY COMPUTATION · MEASURABLE EVIDENCE</strong></p>
-<sub>Public technology portfolio and integration due diligence · Morphic Navigation update: 3 December 2026 · LMA verification summary: 6 December 2026</sub>
+<sub>Public technology portfolio and integration due diligence · Morphic Navigation update: 3 December 2026 · LMA verification summary: 6 December 2026 · Embedded stack evidence: 14 December 2026</sub>
