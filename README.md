@@ -59,9 +59,9 @@ A separate embedded boundary for command validation, controlled forwarding and r
 ### Morphic Vision
 **Local perception**
 
-Deterministic processing of bounded synthetic spatial descriptors, with 64/64 host cases and matching host/STM32H723 results across 12 locked cases. A concrete embedded research foundation for future sensor-facing qualification.
+**TRL 4 achieved (scoped internal assessment).** Standalone embedded typed-perception module: 6,891 ground-truth-derived MOT17 ticks, 7,184/7,184 physical host/STM32F411 comparisons with zero divergence, and 7/7 frozen criteria passed. Live camera/tracker and integrated-system qualification remain open.
 
-[Perception evidence](docs/INTEGRATED_EVIDENCE_MATRIX.md#morphic-vision--synthetic-perception-research)
+[TRL 4 evidence — 15 December 2026](docs/MORPHIC_VISION_TRL4_20261215.md) · [Earlier research](docs/INTEGRATED_EVIDENCE_MATRIX.md#morphic-vision--synthetic-perception-research)
 
 </td>
 <td valign="top">

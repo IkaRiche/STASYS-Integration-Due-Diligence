@@ -17,6 +17,7 @@ A technically serious integrator can obtain **testable external claims, genuine 
 | Scoped TMC digital traces and session denominator | **YES**, public summary | [Mission evidence](MISSION_CONDUCT_EVIDENCE.md) |
 | Embedded TMC recomputation measurement | **YES**, public summary | [Timing](TIMING_EVIDENCE.md) |
 | DRC hardware result matrix | **YES**, sanitized overview | [Integrated evidence](INTEGRATED_EVIDENCE_MATRIX.md#drc--physical-command-path-assurance) |
+| Morphic Vision TRL 4 | **YES**, sanitized standalone module laboratory summary | [15 December 2026 assessment](MORPHIC_VISION_TRL4_20261215.md) |
 | Morphic Vision and Morphic AI scientific qualifications | **YES**, scoped sanitized statements | [Integrated evidence](INTEGRATED_EVIDENCE_MATRIX.md) |
 | Morphic Navigation / MREF-MCU | **YES**, scoped digital and physical MCU laboratory evidence summary; no firmware or raw private logs | [Product evidence](MORPHIC_NAVIGATION_EVIDENCE.md) |
 | Guardian Veil local digital cooperation | **YES**, scoped sanitized statements | [Integrated evidence](INTEGRATED_EVIDENCE_MATRIX.md) |

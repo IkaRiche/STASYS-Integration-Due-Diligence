@@ -50,6 +50,8 @@ This register records accessible source-owned records and public evidence. Selec
 
 ### Morphic Vision — local observation processing
 
+**15 December 2026 update:** [scoped TRL 4](MORPHIC_VISION_TRL4_20261215.md) for a separate typed-perception module on STM32F411. It admits typed track observations and emits non-actuating proposals. 7,184/7,184 physical comparisons; no production ABI or real-camera qualification. The following earlier synthetic-interface profile remains historical, not equivalent to the new module.
+
 - **Existing basis:** deterministic synthetic local observation/descriptor experiments. The public qualification is for supplied synthetic observations, not a physical camera pipeline.
 - **Known resource evidence:** 64/64 host synthetic cases; host/STM32H723 parity across 12 locked synthetic cases; maximum observed descriptor computation 10,036 cycles at 400 MHz in that profile. Stack usage was not measured. The sensor-facing processing budget remains a separate qualification.
 - **Next qualification decision:** reuse the existing fixed 64-cell typed synthetic input and metadata output. Qualify an explicit external admission/encoding boundary, including malformed inputs and provenance. The source-owned integration-test files are distinct from the ordinary library-only CI check; a fresh run must be recorded before promoting the new interface profile.

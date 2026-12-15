@@ -1,5 +1,5 @@
 # STASYS — Integrated Evidence Matrix for Technical Evaluation
-**External engineering summary · Updated 6 December 2026 · Evidence-backed claims vs product objectives**
+**External engineering summary · Updated 15 December 2026 · Evidence-backed claims vs product objectives**
 
 > **The STASYS portfolio comprises distinct technology lines.** Combined integration is a separate system-level evaluation. Results from separate research lines cannot be added together to imply a verified fully integrated product. This matrix is intentionally limited to **observable external behavior** and sanitized custody identifiers. Detailed test vectors, algorithms, firmware and raw private records remain under owner control.
 
@@ -8,7 +8,7 @@
 | Desired integrated result | Closest available evidence | What it supports today | Not yet established |
 |:--|:--|:--|:--|
 | Mission continuity under missing/degraded GNSS and communications | TMC scoped traces; [Morphic Navigation / MREF-MCU](MORPHIC_NAVIGATION_EVIDENCE.md) | Separate bounded mission-state continuity, digital relative-goal navigation and physical MCU laboratory evidence | Absolute GNSS-independent localization, integrated mission continuation, completed physical route, communications-loss or interference resilience |
-| Perception / object continuity with a smaller computing footprint | Morphic Vision local-only **synthetic** perception tests, occlusion and replay interventions | Scoped deterministic response to supplied local observation/degradation primitives | Camera-to-descriptor pipeline, detection/tracking quality on real data, elimination of external vision processors |
+| Perception / object continuity with a smaller computing footprint | [Morphic Vision typed-perception TRL 4](MORPHIC_VISION_TRL4_20261215.md) and separate earlier synthetic research | Standalone laboratory module, 7,184 exact physical comparisons | Live camera/tracker performance, elimination of external vision processors, integrated product |
 | Collision / terrain safety | Independent flight-controller safety authority is explicitly retained; DRC embedded gate separate evidence | Constrained externally authorized outputs and command-path denial in tested channels | End-to-end physical obstacle/terrain detection or avoidance by integrated STASYS |
 | Offline reproduction and causal accountability | StasysOS replay/trace tooling; TMC matching run traces; DRC captured real UART events | Scoped software trace reproduction and selected hardware output observation | Whole-flight multimodule reconstruction, completeness of sensor evidence, human-explainable internal causal proof for each result |
 | Leaderless cooperative protection | Guardian Veil closed scoped digital causal line, held-out protective effect and tested fault resilience; E006 bounded model fixture | Local functional cooperation without runtime leader election or central task assignment **in the qualified digital models** | General multi-aircraft hardware deployment, real-world protective effectiveness, independent physical swarm replication |
@@ -40,6 +40,10 @@ The private owning evidence register and associated hardware bench reports recor
 | Compact security/embedded build | Historically documented approximate **49 KiB Flash** for the stated build configuration | Complete integrated STASYS firmware footprint |
 
 The internal hardware corpus includes original raw UART captures, machine summaries, build identifiers, diagrams and regression evidence. The public matrix records sanitized observations only; the source files are **not mirrored** into this repository. Access to selected original material, if appropriate, requires separate contractual and IP review.
+
+### Morphic Vision — scoped TRL 4 laboratory module
+
+- [15 December 2026 assessment](MORPHIC_VISION_TRL4_20261215.md): 9/9 host tests, 6,891 ground-truth-derived typed ticks, 7,184/7,184 physical comparisons on STM32F411, 7/7 frozen criteria; internal TRL 4 only for the standalone module. No live tracker or integrated-system claim.
 
 ### Morphic Vision — synthetic perception research
 

@@ -4,6 +4,8 @@
 
 This is a **controlled public integration overview**, not an independent scientific proof repository, a certified safety manual or a product release.
 
+**Morphic Vision:** [scoped TRL 4, internal assessment](MORPHIC_VISION_TRL4_20261215.md) for the standalone typed-perception module; not live tracker, integrated product or independent certification.
+
 **Documented scope:** externally described deterministic mission-conduct and runtime-assurance mechanisms have controlled laboratory research. Demonstrated scope depends on its individual test configuration. A requirements visualization is not equivalent to a complete validated onboard mission.
 
 **Qualification to be established separately:** compatibility with a particular vehicle/controller, runtime resource budget, admissible localization and sensor integration, power/reset behavior, independent outcome validation, flight/field safety and applicable regulatory approval.

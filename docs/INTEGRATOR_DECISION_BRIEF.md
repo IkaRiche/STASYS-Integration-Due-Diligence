@@ -36,7 +36,7 @@ This is a **canonical Morphic AI research objective**, not a claimed complete fo
 |:--|:--|:--|
 | DRC physical F411/Matek/H723 benches | Actual UART command-path admission/denial, recovery/reconnect and bounded hardware timings | Not full-system flight safety |
 | TMC digital + target-lab results | Qualified bounded mission decisions and selected hardware recomputation | Not an entire GNSS-independent mission |
-| Morphic Vision | Synthetic local perception and degradation response | Not live camera software replacement |
+| Morphic Vision | [Scoped TRL 4 standalone typed-perception module](MORPHIC_VISION_TRL4_20261215.md); 7,184 exact physical comparisons | Not live camera software replacement or combined integration |
 | Morphic AI | Scoped causal acquired-state digital behavior | Not general completed autonomy |
 | [Morphic Navigation / MREF-MCU](MORPHIC_NAVIGATION_EVIDENCE.md) | Original bounded planar/3D digital evidence; dedicated physical F411 prototype with 19,655-byte integrated image and separate closed-loop HIL results | Full 3D embedded functional union, sensor minima and physical platform integration remain separate qualification targets |
 | Guardian Veil | Scoped leaderless local causal digital cooperation and effect | Not real deployed multi-vehicle protection |
